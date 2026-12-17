@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320">
+<style>
+text { font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; fill: #1a1a1a; }
+.lbl { font-size: 13px; fill: #1a1a1a; }
+.val_es { font-size: 11.5px; fill: #595959; }
+.val_en { font-size: 11.5px; font-weight: 700; fill: #111111; }
+.ax { font-size: 11px; fill: #666666; }
+.leg { font-size: 12px; fill: #1a1a1a; }
+</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="233" cy="24" r="5.5" fill="#ffffff" stroke="#404040" stroke-width="2"/>
+<text x="245" y="28" class="leg">Spanish packet</text>
+<circle cx="367" cy="24" r="5.5" fill="#111111"/>
+<text x="379" y="28" class="leg" font-weight="700">English packet</text>
+<line x1="225.0" y1="44" x2="225.0" y2="268" stroke="#ededed" stroke-width="1"/>
+<text x="225.0" y="286" text-anchor="middle" class="ax">0%</text>
+<line x1="345.0" y1="44" x2="345.0" y2="268" stroke="#ededed" stroke-width="1"/>
+<text x="345.0" y="286" text-anchor="middle" class="ax">25%</text>
+<line x1="465.0" y1="44" x2="465.0" y2="268" stroke="#ededed" stroke-width="1"/>
+<text x="465.0" y="286" text-anchor="middle" class="ax">50%</text>
+<line x1="585.0" y1="44" x2="585.0" y2="268" stroke="#ededed" stroke-width="1"/>
+<text x="585.0" y="286" text-anchor="middle" class="ax">75%</text>
+<line x1="705.0" y1="44" x2="705.0" y2="268" stroke="#ededed" stroke-width="1"/>
+<text x="705.0" y="286" text-anchor="middle" class="ax">100%</text>
+<line x1="225" y1="268" x2="705" y2="268" stroke="#b3b3b3" stroke-width="1"/>
+<text x="209" y="62" text-anchor="end" class="lbl">Screen-reader language tag</text>
+<line x1="250.4" y1="58" x2="413.4" y2="58" stroke="#262626" stroke-width="2.6"/>
+<circle cx="250.4" cy="58" r="5.8" fill="#ffffff" stroke="#404040" stroke-width="2.2"/>
+<circle cx="413.4" cy="58" r="5.8" fill="#111111"/>
+<text x="250.4" y="78" text-anchor="middle" class="val_es">5%</text>
+<text x="424.4" y="62" text-anchor="start" class="val_en">39%</text>
+<text x="209" y="108" text-anchor="end" class="lbl">All 4 accessibility basics</text>
+<line x1="247.4" y1="104" x2="302.3" y2="104" stroke="#262626" stroke-width="2.6"/>
+<circle cx="247.4" cy="104" r="5.8" fill="#ffffff" stroke="#404040" stroke-width="2.2"/>
+<circle cx="302.3" cy="104" r="5.8" fill="#111111"/>
+<text x="247.4" y="124" text-anchor="middle" class="val_es">5%</text>
+<text x="313.3" y="108" text-anchor="start" class="val_en">16%</text>
+<text x="209" y="154" text-anchor="end" class="lbl">Fillable on a computer</text>
+<line x1="370.5" y1="150" x2="398.0" y2="150" stroke="#262626" stroke-width="2.6"/>
+<circle cx="370.5" cy="150" r="5.8" fill="#ffffff" stroke="#404040" stroke-width="2.2"/>
+<circle cx="398.0" cy="150" r="5.8" fill="#111111"/>
+<text x="359.5" y="154" text-anchor="end" class="val_es">30%</text>
+<text x="409.0" y="154" text-anchor="start" class="val_en">36%</text>
+<text x="209" y="200" text-anchor="end" class="lbl">All pages in target language</text>
+<line x1="573.9" y1="196" x2="687.1" y2="196" stroke="#262626" stroke-width="2.6"/>
+<circle cx="573.9" cy="196" r="5.8" fill="#ffffff" stroke="#404040" stroke-width="2.2"/>
+<circle cx="687.1" cy="196" r="5.8" fill="#111111"/>
+<text x="562.9" y="200" text-anchor="end" class="val_es">73%</text>
+<text x="687.1" y="184" text-anchor="middle" class="val_en">96%</text>
+<text x="209" y="246" text-anchor="end" class="lbl">Current school-year edition</text>
+<line x1="665.5" y1="242" x2="699.5" y2="242" stroke="#262626" stroke-width="2.6"/>
+<circle cx="665.5" cy="242" r="5.8" fill="#ffffff" stroke="#404040" stroke-width="2.2"/>
+<circle cx="699.5" cy="242" r="5.8" fill="#111111"/>
+<text x="654.5" y="246" text-anchor="end" class="val_es">92%</text>
+<text x="699.5" y="230" text-anchor="middle" class="val_en">99%</text>
+</svg>
