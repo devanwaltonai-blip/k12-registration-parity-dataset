@@ -1,5 +1,6 @@
 # Beyond "Spanish Available": U.S. K–12 School Registration Parity Dataset (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25312692.svg)](https://doi.org/10.5281/zenodo.25312692)
 [![Interactive Explorer](https://img.shields.io/badge/Interactive%20Site-GitHub%20Pages-1F4E79)](https://devanwaltonai-blip.github.io/k12-registration-parity-dataset/)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![Code License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
@@ -69,8 +70,10 @@ print("Spanish packets with embedded English pages:", df["es_has_eng_leak"].mean
 
 ## How to Cite
 
-**APA 7th:**  
-Walton, D. (2026). *Beyond "Spanish Available": U.S. K–12 School Registration Parity Dataset* (Version 1.0.0) [Data set]. GitHub / Zenodo. https://github.com/devanwaltonai-blip/k12-registration-parity-dataset
+**APA 7th (Version 1.0.0):**  
+Walton, D. (2026). *Beyond "Spanish Available": U.S. K–12 School Registration Parity Dataset* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25312693
+
+**Concept DOI (always resolves to latest version):** [10.5281/zenodo.25312692](https://doi.org/10.5281/zenodo.25312692)
 
 ```bibtex
 @dataset{walton2026registrationparity,
@@ -79,7 +82,8 @@ Walton, D. (2026). *Beyond "Spanish Available": U.S. K–12 School Registration 
   year         = {2026},
   version      = {1.0.0},
   publisher    = {Zenodo},
-  url          = {https://github.com/devanwaltonai-blip/k12-registration-parity-dataset}
+  doi          = {10.5281/zenodo.25312693},
+  url          = {https://doi.org/10.5281/zenodo.25312693}
 }
 ```
 

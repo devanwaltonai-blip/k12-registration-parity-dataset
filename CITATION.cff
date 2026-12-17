@@ -7,8 +7,16 @@ authors:
     given-names: "Devan"
     affiliation: "University at Albany"
     orcid: "https://orcid.org/0009-0009-4905-7976"
-date-released: "2026-12-16"
+date-released: "2026-12-17"
 version: "1.0.0"
+doi: "10.5281/zenodo.25312693"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25312692"
+    description: "Concept DOI representing all versions of this dataset"
+  - type: doi
+    value: "10.5281/zenodo.25312693"
+    description: "Version 1.0.0 Zenodo archive DOI"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/devanwaltonai-blip/k12-registration-parity-dataset"
 url: "https://devanwaltonai-blip.github.io/k12-registration-parity-dataset/"
