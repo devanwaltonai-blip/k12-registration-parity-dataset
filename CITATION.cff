@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "Beyond \"Spanish Available\": U.S. K-12 School Registration Parity Dataset (2026)"
+message: "If you use this dataset or inspection code, please cite it using the metadata below."
+type: dataset
+authors:
+  - family-names: "Walton"
+    given-names: "Devan"
+    affiliation: "University at Albany"
+    orcid: "https://orcid.org/0009-0009-4905-7976"
+date-released: "2026-12-16"
+version: "1.0.0"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/devanwaltonai-blip/k12-registration-parity-dataset"
+url: "https://devanwaltonai-blip.github.io/k12-registration-parity-dataset/"
+abstract: >-
+  Deterministic within-district parity audit of 963 paired English and Spanish U.S. public
+  school student registration PDFs across 683 districts (49 states and the District of Columbia),
+  paired with NCES Common Core of Data operational school counts and supplemental audits of
+  75 school choice/transfer pairs (including Vermont), 27 charter enrollment pairs, and 18
+  single-file unified bilingual forms. Captures PDF accessibility metadata (/Lang, /StructTreeRoot,
+  selectable text, title), interactive digital form fillability, embedded opposite-language pages
+  and legal/civil-rights domains, edition currency, and authoring software—without AI coders.
+keywords:
+  - K-12 education policy
+  - multilingual families
+  - school registration
+  - administrative burden
+  - ADA Title II
+  - WCAG 2.1
+  - digital accessibility
+  - educational leadership
+  - language access

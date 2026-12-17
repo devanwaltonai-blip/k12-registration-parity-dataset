@@ -1,0 +1,37 @@
+{
+  "title": "Beyond \"Spanish Available\": U.S. K-12 School Registration Parity Dataset (2026)",
+  "upload_type": "dataset",
+  "description": "<p>A deterministic, zero-AI-coder parity audit of <strong>963 paired English and Spanish U.S. public school registration PDFs</strong> across <strong>683 school districts</strong> (49 states and the District of Columbia), linked to NCES 2025\u201326 LEA directory metadata, plus supplemental audits of <strong>75 transfer and school choice pairs</strong> (adding Vermont for 50-state + D.C. coverage), <strong>27 charter enrollment pairs</strong>, and <strong>18 unified bilingual single-PDF forms</strong>.</p><p>Across 58.7% of districts (401 of 683), Spanish registration packets fell behind paired English packets on at least one objective front-door check: screen-reader language declaration (28.5% of Spanish PDFs mislabeled as English vs. 5.3% accurately labeled Spanish), embedded untranslated English-only pages (27.2% of Spanish packets; 89% of affected packets leaving signature/consent pages in English), interactive digital fillability (3.2:1 within-district gap), or school-year currency (7.2:1 gap). Small districts (1\u20135 schools) showed the highest rate of embedded English pages (32.5%), whereas very large districts (41+ schools)\u2014facing the April 24, 2026 DOJ ADA Title II WCAG 2.1 AA compliance deadline\u2014showed the highest rate of mislabeling Spanish files as English (38.0%).</p><p>No copyrighted district PDFs are redistributed. This release contains clean derived audit CSVs, summary tables, statistical robustness checks, publication figures, verification scripts, and the interactive GitHub Pages explorer.</p>",
+  "creators": [
+    {
+      "name": "Walton, Devan",
+      "affiliation": "University at Albany",
+      "orcid": "0009-0009-4905-7976"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "K-12 education policy",
+    "multilingual families",
+    "school registration",
+    "administrative burden",
+    "ADA Title II",
+    "WCAG 2.1",
+    "digital accessibility",
+    "educational leadership",
+    "language access",
+    "Title VI",
+    "McKinney-Vento"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://devanwaltonai-blip.github.io/k12-registration-parity-dataset/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other",
+      "scheme": "url"
+    }
+  ]
+}
