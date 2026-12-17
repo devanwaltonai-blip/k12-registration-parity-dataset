@@ -1,0 +1,1105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond "Spanish Available" — U.S. K–12 School Registration Parity Dataset (2026)</title>
+<meta name="description" content="Deterministic parity audit of 963 paired English and Spanish U.S. public school registration packets across 683 districts in 49 states and D.C.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #FAF9F6;
+  --surface: #FFFFFF;
+  --surface-alt: #F3F1EC;
+  --highlight: #FAF6EE;
+  --ink: #1B2430;
+  --ink-2: #47515F;
+  --muted: #6B7686;
+  --border: #E3E0D8;
+  --navy: #1F4E79;
+  --blue: #2A6FB8;
+  --orange: #D9622B;
+  --slate-bar: #C8CDD5;
+  --radius: 12px;
+  --maxw: 1120px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, .serif { font-family: "Source Serif 4", Georgia, serif; letter-spacing: -0.01em; }
+code, pre, .mono { font-family: "JetBrains Mono", ui-monospace, monospace; }
+a { color: var(--navy); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:hover { color: var(--orange); }
+
+/* Sticky Frosted Navbar */
+.nav {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(250, 249, 246, 0.90);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+.nav-inner {
+  max-width: var(--maxw); margin: 0 auto; padding: 12px 24px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.brand {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 700; font-size: 18px; color: var(--ink); text-decoration: none;
+  white-space: nowrap;
+}
+.nav-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.nav-links a {
+  font-size: 14px; font-weight: 500; color: var(--ink-2); text-decoration: none;
+}
+.nav-links a:hover { color: var(--ink); }
+.nav-cta {
+  padding: 6px 13px; border: 1px solid var(--border); border-radius: 8px;
+  background: var(--surface); color: var(--ink) !important; font-weight: 600 !important;
+}
+.nav-cta:hover { border-color: var(--navy); }
+
+/* Sections */
+section { padding: 64px 24px; }
+section.alt { background: var(--surface-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.wrap { max-width: var(--maxw); margin: 0 auto; }
+.kicker {
+  font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--orange); margin-bottom: 10px;
+}
+h1 { font-size: clamp(32px, 4.2vw, 46px); line-height: 1.12; margin: 0 0 18px; }
+h2 { font-size: clamp(24px, 3vw, 32px); line-height: 1.2; margin: 0 0 14px; }
+h3 { font-size: 21px; line-height: 1.28; margin: 0 0 10px; }
+.lead { font-size: 18px; color: var(--ink-2); margin: 0 0 24px; max-width: 62ch; }
+.sublead { font-size: 15.5px; color: var(--ink-2); margin: 0 0 28px; max-width: 72ch; }
+
+/* Buttons */
+.btn-row { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 28px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 10px 18px; border-radius: 8px; font-weight: 600; font-size: 14.5px;
+  text-decoration: none; border: 1px solid transparent; cursor: pointer;
+}
+.btn-primary { background: var(--navy); color: #fff; }
+.btn-primary:hover { background: #163a5c; color: #fff; }
+.btn-secondary { background: var(--surface); color: var(--ink); border-color: var(--border); }
+.btn-secondary:hover { border-color: var(--navy); color: var(--navy); }
+
+/* Hero */
+.hero-grid { display: grid; grid-template-columns: 1.22fr 0.98fr; gap: 36px; align-items: start; }
+@media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; } }
+
+.kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 26px; }
+@media (max-width: 820px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
+.kpi {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 16px 18px;
+}
+.kpi-num { font-family: "Source Serif 4", Georgia, serif; font-size: 30px; font-weight: 700; line-height: 1.1; color: var(--ink); }
+.kpi-lbl { font-size: 13px; font-weight: 600; color: var(--ink); margin-top: 4px; }
+.kpi-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+/* Cards */
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 26px 28px;
+  box-shadow: 0 1px 2px rgba(27, 36, 48, 0.03);
+}
+.card + .card { margin-top: 22px; }
+
+/* Hero Artifact Comparison Card */
+.compare-head {
+  display: flex; justify-content: space-between; align-items: baseline;
+  padding-bottom: 12px; margin-bottom: 14px; border-bottom: 1px solid var(--border);
+}
+.compare-tag {
+  font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--navy);
+}
+.compare-id { font-size: 12px; color: var(--muted); }
+.side-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 520px) { .side-row { grid-template-columns: 1fr; } }
+.side-box {
+  border: 1px solid var(--border); border-radius: 10px; padding: 14px;
+  background: #FCFBF9;
+}
+.side-box.es { background: #FDF7F3; border-color: #EFCBB9; }
+.side-lang { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px; }
+.side-box.en .side-lang { color: var(--blue); }
+.side-box.es .side-lang { color: var(--orange); }
+.metric-line { display: flex; justify-content: space-between; font-size: 13px; padding: 5px 0; border-bottom: 1px dashed var(--border); }
+.metric-line:last-child { border-bottom: none; }
+.metric-line strong { font-weight: 600; }
+.bad { color: #B43C18; font-weight: 700; }
+.good { color: #1E5A96; font-weight: 700; }
+
+/* 3-col idea cards */
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+@media (max-width: 820px) { .grid-3 { grid-template-columns: 1fr; } }
+.step-num {
+  display: inline-flex; width: 28px; height: 28px; align-items: center; justify-content: center;
+  border-radius: 50%; background: var(--surface-alt); border: 1px solid var(--border);
+  font-weight: 700; font-size: 13px; color: var(--navy); margin-bottom: 10px;
+}
+
+/* Interactive Case Tabs */
+.tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+.tab-btn {
+  padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--surface); font-size: 13.5px; font-weight: 600; color: var(--ink-2);
+  cursor: pointer;
+}
+.tab-btn.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+.case-panel { display: none; }
+.case-panel.active { display: block; }
+
+/* Numbered Finding Cards (matching grok-didactic-contracts-2026!) */
+.finding-head { display: flex; gap: 14px; align-items: baseline; margin-bottom: 10px; }
+.finding-num {
+  font-family: "Source Serif 4", Georgia, serif; font-size: 22px; font-weight: 600;
+  color: var(--muted); min-width: 22px;
+}
+.finding-body { margin-left: 36px; }
+@media (max-width: 640px) { .finding-body { margin-left: 0; } }
+.chart-split { display: grid; grid-template-columns: 1.35fr 1fr; gap: 28px; margin-top: 18px; align-items: start; }
+@media (max-width: 840px) { .chart-split { grid-template-columns: 1fr; } }
+.chart-title { font-size: 14.5px; font-weight: 700; margin: 0 0 3px; color: var(--ink); }
+.chart-sub { font-size: 13px; color: var(--muted); margin: 0 0 12px; }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 12px; font-size: 12.5px; color: var(--ink-2); }
+.legend-item { display: inline-flex; align-items: center; gap: 6px; }
+.dot { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+
+.bar-row {
+  display: grid; grid-template-columns: 185px 1fr; gap: 12px; align-items: center;
+  padding: 8px 10px; border-radius: 8px;
+}
+.bar-row.hl { background: var(--highlight); }
+.bar-lbl { text-align: right; font-size: 13px; font-weight: 500; color: var(--ink); line-height: 1.28; }
+.bar-lbl small { display: block; font-size: 11.5px; color: var(--muted); font-weight: 400; }
+.bar-stack { display: flex; flex-direction: column; gap: 5px; }
+.bar-track { display: flex; align-items: center; gap: 8px; }
+.bar-fill { height: 13px; border-radius: 0 5px 5px 0; min-width: 3px; }
+.bar-fill.en { background: var(--blue); }
+.bar-fill.es { background: var(--orange); }
+.bar-fill.muted { background: var(--slate-bar); }
+.bar-val { font-size: 12.5px; font-weight: 600; color: var(--ink); white-space: nowrap; }
+@media (max-width: 600px) { .bar-row { grid-template-columns: 130px 1fr; } }
+
+details.nums {
+  margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--border);
+  font-size: 13.5px; color: var(--ink-2);
+}
+details.nums summary {
+  cursor: pointer; font-weight: 600; color: var(--navy); user-select: none;
+}
+details.nums p { margin: 10px 0 0; }
+
+/* U.S. State Tile Map (12-col CSS grid, inspired by k12-ai-policy-atlas) */
+.map-layout { display: grid; grid-template-columns: 1.35fr 0.85fr; gap: 28px; align-items: start; }
+@media (max-width: 900px) { .map-layout { grid-template-columns: 1fr; } }
+.tile-grid {
+  display: grid; grid-template-columns: repeat(12, 1fr); gap: 5px;
+}
+.tile {
+  aspect-ratio: 1; border-radius: 6px; border: 1px solid var(--border);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  font-size: 11.5px; font-weight: 700; cursor: pointer; transition: transform 0.1s, border-color 0.1s;
+  background: var(--surface); color: var(--ink); padding: 2px;
+}
+.tile small { font-size: 9.5px; font-weight: 500; opacity: 0.85; }
+.tile:hover { transform: translateY(-1px); border-color: var(--ink); }
+.tile.active { outline: 2.5px solid var(--orange); outline-offset: 1px; }
+.tile.t0 { background: #F1EFEA; color: var(--muted); }
+.tile.t1 { background: #DCE7F2; color: #16334D; }
+.tile.t2 { background: #9EC0DF; color: #102A43; }
+.tile.t3 { background: #4F86BE; color: #FFFFFF; }
+.tile.t4 { background: #1F4E79; color: #FFFFFF; }
+.map-legend { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 12px; font-size: 12px; color: var(--muted); }
+.swatch { width: 14px; height: 14px; border-radius: 3px; display: inline-block; vertical-align: middle; margin-right: 4px; border: 1px solid rgba(0,0,0,0.08); }
+
+/* Directory / Explorer */
+.controls {
+  display: grid; grid-template-columns: 1.6fr 0.8fr 1fr 1.1fr 0.9fr auto; gap: 10px;
+  margin-bottom: 16px;
+}
+@media (max-width: 960px) { .controls { grid-template-columns: 1fr 1fr; } }
+.controls input, .controls select {
+  width: 100%; padding: 9px 11px; border: 1px solid var(--border); border-radius: 8px;
+  background: var(--surface); color: var(--ink); font-size: 13.5px; font-family: inherit;
+}
+.table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { background: var(--surface-alt); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-2); }
+tr:last-child td { border-bottom: none; }
+.pill {
+  display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 600;
+  margin: 1px 3px 1px 0; white-space: nowrap;
+}
+.pill-warn { background: #FDECE4; color: #A63B14; }
+.pill-ok { background: #E6F2EC; color: #1B6443; }
+.pill-info { background: #E6EFF8; color: #1F4E79; }
+.pager {
+  display: flex; justify-content: space-between; align-items: center; margin-top: 14px;
+  font-size: 13.5px; color: var(--ink-2);
+}
+
+/* Publication Figures Gallery */
+.fig-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
+.fig-card img { width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 8px; background: #fff; }
+.fig-meta { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 12px; font-size: 13px; color: var(--ink-2); }
+
+/* Downloads & Citation */
+.dl-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 20px; }
+@media (max-width: 820px) { .dl-grid { grid-template-columns: 1fr; } }
+.dl-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px;
+  display: flex; flex-direction: column; justify-content: space-between;
+}
+.dl-card h4 { margin: 0 0 6px; font-size: 15px; font-family: "JetBrains Mono", monospace; }
+.dl-card p { margin: 0 0 12px; font-size: 13.5px; color: var(--ink-2); }
+pre.codebox {
+  background: #1B2430; color: #F1F5F9; padding: 16px 18px; border-radius: 10px;
+  overflow-x: auto; font-size: 13px; line-height: 1.55; margin: 0;
+}
+.cite-grid { display: grid; grid-template-columns: 1.35fr 0.85fr; gap: 22px; }
+@media (max-width: 860px) { .cite-grid { grid-template-columns: 1fr; } }
+.copy-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.copy-btn {
+  padding: 5px 11px; border-radius: 6px; border: 1px solid var(--border); background: var(--surface);
+  font-size: 12.5px; font-weight: 600; cursor: pointer; color: var(--ink);
+}
+.copy-btn:hover { border-color: var(--navy); color: var(--navy); }
+
+footer {
+  border-top: 1px solid var(--border); padding: 32px 24px;
+  font-size: 13.5px; color: var(--muted);
+}
+.foot-inner { max-width: var(--maxw); margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+</style>
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="nav-inner">
+    <a class="brand" href="#top">Beyond "Spanish Available"</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#idea">The idea</a>
+      <a href="#cases">Real packets</a>
+      <a href="#findings">Findings</a>
+      <a href="#map">State map</a>
+      <a href="#browse">Browse</a>
+      <a href="#figures">Figures</a>
+      <a href="#data">Get the data</a>
+      <a href="#cite">Cite</a>
+      <a class="nav-cta" href="https://github.com/devanwaltonai-blip/k12-registration-parity-dataset" target="_blank" rel="noopener">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="kicker">U.S. K–12 School Registration Parity Dataset · 2026</div>
+        <h1>Beyond "Spanish Available": What Families Actually Receive at the School Front Door</h1>
+        <p class="lead">
+          A deterministic, zero-AI-coder audit of <strong>963 paired English and Spanish registration PDFs</strong> across <strong>683 U.S. public school districts</strong> (49 states and D.C.), plus 120 school choice, charter, and unified bilingual files.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#browse">Browse 683 districts</a>
+          <a class="btn btn-secondary" href="#data">Download CSVs</a>
+          <a class="btn btn-secondary" href="#cite">Cite dataset</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="compare-head">
+          <span class="compare-tag">Two Parents, One 212-School District</span>
+          <span class="compare-id mono">Pair JCD5637E52 · Jan 2025</span>
+        </div>
+        <p style="font-size:13.5px;color:var(--ink-2);margin:0 0 12px;">
+          Both parents download the same 3-page Early Entrance Kindergarten PDF dated January 2025. Only the English file lets a parent type or use a screen reader properly.
+        </p>
+        <div class="side-row">
+          <div class="side-box en">
+            <div class="side-lang">English PDF</div>
+            <div class="metric-line"><span>Fillable fields</span><span class="good">217 boxes</span></div>
+            <div class="metric-line"><span>Screen-reader tag</span><span class="good">en-US (valid)</span></div>
+            <div class="metric-line"><span>All pages in EN</span><span class="good">3 of 3</span></div>
+          </div>
+          <div class="side-box es">
+            <div class="side-lang">Spanish PDF</div>
+            <div class="metric-line"><span>Fillable fields</span><span class="bad">0 boxes (flat)</span></div>
+            <div class="metric-line"><span>Screen-reader tag</span><span class="bad">en-US (wrong)</span></div>
+            <div class="metric-line"><span>Completion mode</span><span class="bad">Print &amp; handwrite</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi">
+        <div class="kpi-num">963</div>
+        <div class="kpi-lbl">Paired Registration PDFs</div>
+        <div class="kpi-sub">683 districts · 49 states + D.C. (+ VT choice)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-num">58.7%</div>
+        <div class="kpi-lbl">Districts With ≥1 Parity Gap</div>
+        <div class="kpi-sub">401 of 683 districts disadvantage Spanish</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-num">28.5%</div>
+        <div class="kpi-lbl">Spanish Files Labeled "English"</div>
+        <div class="kpi-sub">vs. only 5.3% labeled Spanish for screen readers</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-num">27.2%</div>
+        <div class="kpi-lbl">Embed English-Only Pages</div>
+        <div class="kpi-sub">262 packets (796 pages); 89% signature/consent</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE IDEA -->
+<section class="alt" id="idea">
+  <div class="wrap">
+    <div class="kicker">Policy Framework</div>
+    <h2>Laws do not enroll children. Forms do.</h2>
+    <p class="sublead">
+      Posting a "Spanish Registration Packet" link checks a box for symbolic compliance. When districts maintain split English and Spanish files without a parity routine, everyday shortcuts accumulate into <strong>translation maintenance debt</strong>—and impose unequal administrative burden across three converging federal mandates: Title VI (<em>Lau v. Nichols</em>), McKinney-Vento, and the DOJ’s 2024 ADA Title II WCAG 2.1 Level AA rule (deadlines: April 24, 2026 for large jurisdictions; April 26, 2027 for smaller districts).
+    </p>
+    <div class="grid-3">
+      <div class="card">
+        <div class="step-num">1</div>
+        <h3>Learning costs</h3>
+        <p style="margin:0;font-size:14.5px;color:var(--ink-2);">Untranslated housing, health, or Medicaid consent pages—and outdated school-year editions—hide rights and rules at the exact moment parents must sign.</p>
+      </div>
+      <div class="card">
+        <div class="step-num">2</div>
+        <h3>Compliance costs</h3>
+        <p style="margin:0;font-size:14.5px;color:var(--ink-2);">When English families type and email a PDF while Spanish families get a flat scan—or a Spanish PDF whose screen-reader language is set to English—entry takes more time and effort.</p>
+      </div>
+      <div class="card">
+        <div class="step-num">3</div>
+        <h3>Psychological costs</h3>
+        <p style="margin:0;font-size:14.5px;color:var(--ink-2);">Opening a packet that welcomes families in Spanish on page 1 and switches to unreadable English legal waivers on page 5 signals who the school system was built for.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REAL PACKETS -->
+<section id="cases">
+  <div class="wrap">
+    <div class="kicker">Real Packets</div>
+    <h2>Four everyday ways "Spanish available" breaks down</h2>
+    <p class="sublead">Every example below comes directly from the archived December 2026 public PDFs. No AI coders were used—every property is verifiable in the saved file.</p>
+
+    <div class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="c1">1. Fillable vs. Flat</button>
+      <button class="tab-btn" data-tab="c2">2. Spanish Cover, English Consent</button>
+      <button class="tab-btn" data-tab="c3">3. English McKinney-Vento Form</button>
+      <button class="tab-btn" data-tab="c4">4. Four-Year Edition Lag</button>
+    </div>
+
+    <div class="card case-panel active" id="c1">
+      <div class="compare-head">
+        <span class="compare-tag">Compound Accessibility + Fillability Gap · Large Urban District (MD, 212 schools)</span>
+        <span class="compare-id mono">Pair JCD5637E52</span>
+      </div>
+      <p style="margin:0 0 12px;color:var(--ink-2);">
+        Both files are dated January 2025 and have 3 pages. The English PDF offers <strong>217 interactive typing boxes</strong> and declares <code>/Lang = en-US</code>. The Spanish PDF offers <strong>0 typing boxes</strong> and leaves <code>/Lang = en-US</code> untouched—so assistive software reads Spanish text in English phonetics. Similar 0-vs-200+ widget gaps appear in other major urban systems (e.g., <code>G58D35B2FD</code> in CO with 273 vs. 0; <code>R2FA6D2660</code> in AK with 252 vs. 0).
+      </p>
+    </div>
+
+    <div class="card case-panel" id="c2">
+      <div class="compare-head">
+        <span class="compare-tag">Embedded English Consent Page · AR Registration Packet (2026–2027)</span>
+        <span class="compare-id mono">Pair L7F20537C8</span>
+      </div>
+      <p style="margin:0 0 12px;color:var(--ink-2);">
+        Page 1 of the 15-page Spanish packet welcomes families warmly in Spanish (<em>"Somos diversos. Comprometidos. Unidos. Un lugar para todos."</em>). Four pages later, on page 5, the packet switches completely to English for a <strong>Health Services Consent to Release Personal Identifiable Information</strong> (Medicaid/EPSDT billing authorization).
+      </p>
+    </div>
+
+    <div class="card case-panel" id="c3">
+      <div class="compare-head">
+        <span class="compare-tag">Untranslated Federal Housing Protection · CA Registration Packet</span>
+        <span class="compare-id mono">Pair N8C8BA5D01</span>
+      </div>
+      <p style="margin:0 0 12px;color:var(--ink-2);">
+        Inside a 16-page Spanish enrollment packet with a Spanish welcome checklist on page 1, page 10 is the <strong>McKinney-Vento Housing Questionnaire</strong>—the form that determines whether a child in temporary or doubled-up housing receives federal school stability and transportation rights. Page 10 is 100% English.
+      </p>
+    </div>
+
+    <div class="card case-panel" id="c4">
+      <div class="compare-head">
+        <span class="compare-tag">Translation Maintenance Debt · MI Registration Packet</span>
+        <span class="compare-id mono">Pair N214C34534</span>
+      </div>
+      <p style="margin:0 0 12px;color:var(--ink-2);">
+        The English enrollment packet runs <strong>21 pages</strong> and is updated for the <strong>2026–2027</strong> school year. Posted right beside it, the Spanish packet runs <strong>16 pages</strong>—five pages shorter—and still cites <strong>2022–2023</strong>, four years out of date.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FINDINGS -->
+<section class="alt" id="findings">
+  <div class="wrap">
+    <div class="kicker">Five Core Findings</div>
+    <h2>What the 963-pair deterministic audit shows</h2>
+    <p class="sublead">Every measurement comes directly from archived PDF binaries and page text layers—zero AI coders. Every paired gap persists when restricted to one packet per district (<em>N</em> = 683) and after excluding New York and California.</p>
+
+    <!-- FINDING 1 -->
+    <div class="card">
+      <div class="finding-head">
+        <span class="finding-num">1</span>
+        <h3>English packets beat paired Spanish packets on every front-door check</h3>
+      </div>
+      <div class="finding-body">
+        <p style="margin:0;color:var(--ink-2);">
+          In <strong>58.7% of districts (401 of 683)</strong>, the Spanish packet fell behind its English counterpart on at least one objective check. The steepest gap is the screen-reader language tag: <strong>28.5% of Spanish files</strong> were actively mislabeled as English, compared with just <strong>5.3%</strong> accurately labeled Spanish.
+        </p>
+
+        <div class="chart-split">
+          <div>
+            <div class="chart-title">Share of paired packets passing each check</div>
+            <div class="chart-sub">963 matched pairs across 683 districts (438 pairs for school-year currency).</div>
+            <div class="legend">
+              <span class="legend-item"><span class="dot" style="background:var(--blue)"></span>English packet</span>
+              <span class="legend-item"><span class="dot" style="background:var(--orange)"></span>Spanish packet</span>
+            </div>
+
+            <div class="bar-row hl">
+              <div class="bar-lbl">Correct screen-reader language<small>37.3× within-district gap</small></div>
+              <div class="bar-stack">
+                <div class="bar-track"><div class="bar-fill en" style="width:39.3%"></div><span class="bar-val">39.3%</span></div>
+                <div class="bar-track"><div class="bar-fill es" style="width:5.3%"></div><span class="bar-val">5.3%</span></div>
+              </div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-lbl">Meets all 4 accessibility basics<small>text, tags, language, title</small></div>
+              <div class="bar-stack">
+                <div class="bar-track"><div class="bar-fill en" style="width:16.1%"></div><span class="bar-val">16.1%</span></div>
+                <div class="bar-track"><div class="bar-fill es" style="width:4.7%"></div><span class="bar-val">4.7%</span></div>
+              </div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-lbl">All pages in target language<small>no untranslated pages mixed in</small></div>
+              <div class="bar-stack">
+                <div class="bar-track"><div class="bar-fill en" style="width:96.3%"></div><span class="bar-val">96.3%</span></div>
+                <div class="bar-track"><div class="bar-fill es" style="width:72.7%"></div><span class="bar-val">72.7%</span></div>
+              </div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-lbl">Fillable on a computer<small>80 EN-only vs. 25 ES-only</small></div>
+              <div class="bar-stack">
+                <div class="bar-track"><div class="bar-fill en" style="width:36.0%"></div><span class="bar-val">36.0%</span></div>
+                <div class="bar-track"><div class="bar-fill es" style="width:30.3%"></div><span class="bar-val">30.3%</span></div>
+              </div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-lbl">Current school-year edition<small>ES stale 7.2× more often</small></div>
+              <div class="bar-stack">
+                <div class="bar-track"><div class="bar-fill en" style="width:98.9%"></div><span class="bar-val">98.9%</span></div>
+                <div class="bar-track"><div class="bar-fill es" style="width:91.8%"></div><span class="bar-val">91.8%</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="chart-title">When English had a valid tag (378 pairs)</div>
+            <div class="chart-sub">What happened to the paired Spanish file in those exact districts.</div>
+            <div class="bar-row hl" style="grid-template-columns:135px 1fr;">
+              <div class="bar-lbl">Left as "English"</div>
+              <div class="bar-track"><div class="bar-fill es" style="width:62.7%"></div><span class="bar-val">63% (237)</span></div>
+            </div>
+            <div class="bar-row" style="grid-template-columns:135px 1fr;">
+              <div class="bar-lbl">No tag at all</div>
+              <div class="bar-track"><div class="bar-fill muted" style="width:25.4%"></div><span class="bar-val">25% (96)</span></div>
+            </div>
+            <div class="bar-row" style="grid-template-columns:135px 1fr;">
+              <div class="bar-lbl">Updated to Spanish</div>
+              <div class="bar-track"><div class="bar-fill en" style="width:11.1%"></div><span class="bar-val">11% (42)</span></div>
+            </div>
+            <p style="font-size:12.5px;color:var(--muted);margin:10px 0 0;">
+              Even districts that configured accessibility properly on their English PDF left the Spanish copy mislabeled nearly two-thirds of the time.
+            </p>
+          </div>
+        </div>
+
+        <details class="nums">
+          <summary>The numbers (exact paired McNemar tests &amp; robustness)</summary>
+          <p>
+            Exact two-sided McNemar binomial tests across all 963 pairs: accurate <code>/Lang</code> (336 vs. 9 discordant, <em>p</em> &lt; .0001), all 4 mechanical ADA/WCAG basics (120 vs. 10, <em>p</em> &lt; .0001), strictly higher 4-point score (393 vs. 80, <em>p</em> &lt; .0001), free of opposite-language pages (248 vs. 21, <em>p</em> &lt; .0001), digitally fillable (80 vs. 25, <em>p</em> &lt; .0001), structurally tagged (69 vs. 36, <em>p</em> = .002), newer in-text school year (36 vs. 5, <em>p</em> &lt; .0001), newer PDF timestamp (87 vs. 44, <em>p</em> &lt; .001). Every check remains significant at <em>p</em> ≤ .004 restricted to 1 pair per district (<em>N</em> = 683) and at <em>p</em> &lt; .001 excluding NY (<em>N</em> = 791) and excluding both NY &amp; CA (<em>N</em> = 649).
+          </p>
+        </details>
+      </div>
+    </div>
+
+    <!-- FINDING 2 -->
+    <div class="card">
+      <div class="finding-head">
+        <span class="finding-num">2</span>
+        <h3>Nearly 9 in 10 Spanish packets with English pages ask parents to sign legal forms they cannot read</h3>
+      </div>
+      <div class="finding-body">
+        <p style="margin:0;color:var(--ink-2);">
+          <strong>262 of 963 Spanish packets (27.2%)</strong> embedded at least one English-only page alongside Spanish pages—<strong>796 untranslated pages</strong> total (versus just 3.7% of English packets containing a Spanish page). Those untranslated pages were not decorative flyers: they carried binding signatures, medical clearances, Medicaid billing consent, FERPA records releases, and McKinney-Vento housing questionnaires.
+        </p>
+
+        <div style="margin-top:16px;">
+          <div class="chart-title">Share of those 262 affected Spanish packets leaving each form type in English</div>
+          <div class="chart-sub">Packets can match more than one domain; percentages use 262 affected packets as denominator.</div>
+          <div class="bar-row hl"><div class="bar-lbl">Signature or legal consent</div><div class="bar-track"><div class="bar-fill es" style="width:88.5%"></div><span class="bar-val">89% (232 packets)</span></div></div>
+          <div class="bar-row"><div class="bar-lbl">Health or immunization</div><div class="bar-track"><div class="bar-fill es" style="width:72.1%"></div><span class="bar-val">72% (189 packets)</span></div></div>
+          <div class="bar-row"><div class="bar-lbl">Medicaid billing consent</div><div class="bar-track"><div class="bar-fill muted" style="width:27.5%"></div><span class="bar-val">27% (72 packets)</span></div></div>
+          <div class="bar-row"><div class="bar-lbl">Student records (FERPA)</div><div class="bar-track"><div class="bar-fill muted" style="width:19.5%"></div><span class="bar-val">19% (51 packets)</span></div></div>
+          <div class="bar-row"><div class="bar-lbl">Temporary housing (McKinney-Vento)</div><div class="bar-track"><div class="bar-fill muted" style="width:9.9%"></div><span class="bar-val">10% (26 packets)</span></div></div>
+          <div class="bar-row"><div class="bar-lbl">Home language survey</div><div class="bar-track"><div class="bar-fill muted" style="width:9.5%"></div><span class="bar-val">10% (25 packets)</span></div></div>
+        </div>
+
+        <details class="nums">
+          <summary>The numbers (threshold sensitivity)</summary>
+          <p>
+            Embedded English-page prevalence is stable across strictness cutoffs: 28.1% (271 packets, 812 pages) at ≥30 words &amp; ≥70% English indicators; 27.2% (262 packets, 794 pages) at ≥30 words &amp; ≥78% (primary); 26.2% (252 packets) at ≥40 words &amp; ≥85%; and 25.4% (245 packets, 747 pages) at ≥50 words &amp; ≥90%.
+          </p>
+        </details>
+      </div>
+    </div>
+
+    <!-- FINDING 3 -->
+    <div class="card">
+      <div class="finding-head">
+        <span class="finding-num">3</span>
+        <h3>Small and large districts hit opposite walls</h3>
+      </div>
+      <div class="finding-body">
+        <p style="margin:0 0 14px;color:var(--ink-2);">
+          Linking pairs to NCES school counts (<em>n</em> = 907) reveals a clean crossover. <strong>Small districts (1–5 schools)</strong> have more than double the rate of English pages mixed into Spanish packets (<strong>32.5%</strong> vs. <strong>15.2%</strong> in very large districts). Yet <strong>very large districts (41+ schools)</strong>—the exact systems facing the April 24, 2026 ADA Title II deadline—mislabeled Spanish files as English at the highest rate (<strong>38.0%</strong> vs. <strong>26.9%</strong> in small districts).
+        </p>
+
+        <!-- Clean inline SVG crossover in matching warm editorial blue/orange palette -->
+        <svg viewBox="0 0 760 285" style="width:100%;max-width:740px;height:auto;display:block;margin:8px 0;" aria-label="Crossover chart by district size">
+          <line x1="60" y1="220" x2="540" y2="220" stroke="#C9C5BC" stroke-width="1"/>
+          <line x1="60" y1="175" x2="540" y2="175" stroke="#ECEAE4" stroke-width="1"/>
+          <line x1="60" y1="130" x2="540" y2="130" stroke="#ECEAE4" stroke-width="1"/>
+          <line x1="60" y1="85" x2="540" y2="85" stroke="#ECEAE4" stroke-width="1"/>
+          <line x1="60" y1="40" x2="540" y2="40" stroke="#ECEAE4" stroke-width="1"/>
+          <g font-family="Inter,sans-serif" font-size="11" fill="#6B7686" text-anchor="end">
+            <text x="50" y="224">0%</text><text x="50" y="179">10%</text><text x="50" y="134">20%</text><text x="50" y="89">30%</text><text x="50" y="44">40%</text>
+          </g>
+          <!-- Dashed blue = English pages inside Spanish packet (32.5, 25.0, 25.4, 15.2) -->
+          <polyline fill="none" stroke="#2A6FB8" stroke-width="2.6" stroke-dasharray="6,4" points="115,73.8 245,107.5 375,105.7 505,151.6"/>
+          <!-- Solid orange = Mislabeled English /Lang (26.9, 28.7, 26.2, 38.0) -->
+          <polyline fill="none" stroke="#D9622B" stroke-width="3" points="115,99.0 245,90.9 375,102.1 505,49.0"/>
+          <g>
+            <circle cx="115" cy="73.8" r="5" fill="#fff" stroke="#2A6FB8" stroke-width="2.4"/>
+            <circle cx="245" cy="107.5" r="5" fill="#fff" stroke="#2A6FB8" stroke-width="2.4"/>
+            <circle cx="375" cy="105.7" r="5" fill="#fff" stroke="#2A6FB8" stroke-width="2.4"/>
+            <circle cx="505" cy="151.6" r="5" fill="#fff" stroke="#2A6FB8" stroke-width="2.4"/>
+            <circle cx="115" cy="99.0" r="5.5" fill="#D9622B"/>
+            <circle cx="245" cy="90.9" r="5.5" fill="#D9622B"/>
+            <circle cx="375" cy="102.1" r="5.5" fill="#D9622B"/>
+            <circle cx="505" cy="49.0" r="5.5" fill="#D9622B"/>
+          </g>
+          <g font-family="Inter,sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+            <text x="115" y="61" fill="#2A6FB8">32.5%</text><text x="115" y="119" fill="#D9622B">26.9%</text>
+            <text x="245" y="79" fill="#D9622B">28.7%</text><text x="245" y="128" fill="#2A6FB8">25.0%</text>
+            <text x="375" y="89" fill="#D9622B">26.2%</text><text x="375" y="127" fill="#2A6FB8">25.4%</text>
+            <text x="505" y="36" fill="#D9622B">38.0%</text><text x="505" y="172" fill="#2A6FB8">15.2%</text>
+          </g>
+          <g font-family="Inter,sans-serif" text-anchor="start">
+            <text x="524" y="47" font-size="12.5" font-weight="700" fill="#D9622B">Mislabeled "English"</text>
+            <text x="524" y="63" font-size="11.5" fill="#6B7686">for screen readers (ADA Title II)</text>
+            <text x="524" y="149" font-size="12.5" font-weight="700" fill="#2A6FB8">Includes English pages</text>
+            <text x="524" y="165" font-size="11.5" fill="#6B7686">inside Spanish packet</text>
+          </g>
+          <g font-family="Inter,sans-serif" text-anchor="middle">
+            <text x="115" y="242" font-size="12" font-weight="700" fill="#1B2430">Small</text><text x="115" y="257" font-size="11" fill="#6B7686">1–5 schools (357)</text>
+            <text x="245" y="242" font-size="12" font-weight="700" fill="#1B2430">Medium</text><text x="245" y="257" font-size="11" fill="#6B7686">6–15 schools (328)</text>
+            <text x="375" y="242" font-size="12" font-weight="700" fill="#1B2430">Large</text><text x="375" y="257" font-size="11" fill="#6B7686">16–40 schools (130)</text>
+            <text x="505" y="242" font-size="12" font-weight="700" fill="#1B2430">Very large</text><text x="505" y="257" font-size="11" fill="#6B7686">41+ schools (92)</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <!-- FINDING 4 -->
+    <div class="card">
+      <div class="finding-head">
+        <span class="finding-num">4</span>
+        <h3>Unconfigured office templates—especially Microsoft Word—drive most mislabeling</h3>
+      </div>
+      <div class="finding-body">
+        <p style="margin:0 0 14px;color:var(--ink-2);">
+          Among <strong>357 Spanish packets exported from Microsoft Office</strong>, <strong>59.1%</strong> carried an English screen-reader language tag (only 3.4% declared Spanish) because staff overwrite English templates without changing document language settings. Adobe led on fillability (58.4%) but omitted language tags 87.8% of the time; office scanners stripped language tags (100%), reading structure (85.8%), and fillability (94.7%).
+        </p>
+        <div class="bar-row hl"><div class="bar-lbl">Microsoft Office (n = 357)<small>92% tagged · 29% fillable</small></div><div class="bar-track"><div class="bar-fill es" style="width:59.1%"></div><span class="bar-val">59.1% mislabeled English</span></div></div>
+        <div class="bar-row"><div class="bar-lbl">Google Docs / Chrome (n = 109)<small>26% valid Spanish · 14% fillable</small></div><div class="bar-track"><div class="bar-fill es" style="width:33.9%"></div><span class="bar-val">33.9% mislabeled English</span></div></div>
+        <div class="bar-row"><div class="bar-lbl">Adobe Acrobat / InDesign (n = 221)<small>88% missing tag · 58% fillable</small></div><div class="bar-track"><div class="bar-fill muted" style="width:8.1%"></div><span class="bar-val">8.1% mislabeled English</span></div></div>
+        <div class="bar-row"><div class="bar-lbl">Office Scanner / Copier (n = 113)<small>100% missing tag · 5% fillable</small></div><div class="bar-track"><div class="bar-fill muted" style="width:1%"></div><span class="bar-val">0.0% (100% missing tag)</span></div></div>
+      </div>
+    </div>
+
+    <!-- FINDING 5 -->
+    <div class="card">
+      <div class="finding-head">
+        <span class="finding-num">5</span>
+        <h3>School choice and charter applications widen the gap—while unified bilingual files stop version drift</h3>
+      </div>
+      <div class="finding-body">
+        <p style="margin:0;color:var(--ink-2);">
+          In our supplemental audits of integration gateways, <strong>37.3% of Spanish transfer/choice packets</strong> (28 of 75) and <strong>55.6% of Spanish charter packets</strong> (15 of 27; 0 labeled Spanish) were mislabeled as English, and English charter forms were more than twice as likely to be fillable (40.7% vs. 18.5%). By contrast, <strong>18 districts</strong> published a single <strong>unified bilingual PDF</strong> containing both languages—structurally eliminating version lag and missing annexes, though still requiring a quick pre-posting accessibility check (8 of 18 fillable).
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTERACTIVE STATE TILE MAP -->
+<section id="map">
+  <div class="wrap">
+    <div class="kicker">Geographic Coverage · 49 States + D.C. (+ VT Choice)</div>
+    <h2>Click any state to inspect its parity profile</h2>
+    <p class="sublead">Tiles are shaded by archived registration pair count. Click any state to inspect its breakdown and filter the searchable district directory below.</p>
+
+    <div class="map-layout">
+      <div>
+        <div class="tile-grid" id="tileGrid"></div>
+        <div class="map-legend">
+          <span><span class="swatch" style="background:#F1EFEA"></span>Choice only (VT)</span>
+          <span><span class="swatch" style="background:#DCE7F2"></span>1–5 pairs</span>
+          <span><span class="swatch" style="background:#9EC0DF"></span>6–19 pairs</span>
+          <span><span class="swatch" style="background:#4F86BE"></span>20–49 pairs</span>
+          <span><span class="swatch" style="background:#1F4E79"></span>50+ pairs</span>
+        </div>
+      </div>
+
+      <div class="card" id="stateDetail">
+        <div class="compare-head">
+          <span class="compare-tag" id="sdTitle">All 49 States + D.C.</span>
+          <button class="copy-btn" id="clearStateBtn" style="display:none;">Show all</button>
+        </div>
+        <div id="sdBody" style="font-size:14px;color:var(--ink-2);">
+          Click a state tile on the left to inspect its exact pair count, screen-reader mislabeling rate, embedded English-page rate, and fillability parity—and jump straight to its districts in the explorer below.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTERACTIVE EXPLORER -->
+<section class="alt" id="browse">
+  <div class="wrap">
+    <div class="kicker">Interactive Explorer</div>
+    <h2>Browse all 963 paired registration packets</h2>
+    <p class="sublead">Filter by state, district size, specific parity gap, or authoring tool. Every record links back to the public district webpage observed in December 2026.</p>
+
+    <div class="controls">
+      <input type="search" id="qInput" placeholder="Search district, state, or record ID…">
+      <select id="stSelect"><option value="">All states</option></select>
+      <select id="szSelect">
+        <option value="">All district sizes</option>
+        <option value="small (1-5 schools)">Small (1–5 schools)</option>
+        <option value="medium (6-15 schools)">Medium (6–15 schools)</option>
+        <option value="large (16-40 schools)">Large (16–40 schools)</option>
+        <option value="very_large (41+ schools)">Very large (41+ schools)</option>
+        <option value="unknown">Unmatched NCES</option>
+      </select>
+      <select id="gapSelect">
+        <option value="">All packets</option>
+        <option value="any">Any Spanish gap (557)</option>
+        <option value="lang">Mislabeled /Lang = EN (274)</option>
+        <option value="leak">Embedded English pages (262)</option>
+        <option value="fill">EN fillable / ES flat (80)</option>
+        <option value="stale">Outdated ES school year (36)</option>
+        <option value="clean">No flagged gap (406)</option>
+      </select>
+      <select id="toolSelect">
+        <option value="">All ES software</option>
+        <option value="ms_office">Microsoft Office</option>
+        <option value="adobe">Adobe</option>
+        <option value="scanner_copier">Scanner / Copier</option>
+        <option value="google_chrome">Google / Chrome</option>
+        <option value="other">Other</option>
+      </select>
+      <button class="btn btn-secondary" id="resetBtn" style="padding:9px 14px;">Reset</button>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>District &amp; State</th>
+            <th>Size</th>
+            <th>Pages (EN/ES)</th>
+            <th>Screen-Reader Tag</th>
+            <th>Fillable (EN/ES)</th>
+            <th>Parity Flags</th>
+          </tr>
+        </thead>
+        <tbody id="explorerBody">
+          <tr><td colspan="6" style="text-align:center;color:var(--muted);padding:24px;">Loading 963 records…</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="pager">
+      <span id="pagerInfo"></span>
+      <div style="display:flex;gap:8px;">
+        <button class="copy-btn" id="prevBtn">← Previous</button>
+        <button class="copy-btn" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PUBLICATION FIGURES -->
+<section id="figures">
+  <div class="wrap">
+    <div class="kicker">Publication-Ready Monochrome Figures</div>
+    <h2>APA figures for papers, policy briefs, and board decks</h2>
+    <p class="sublead">High-contrast, pared-down monochrome figures designed for print and journal reproduction (CC BY 4.0).</p>
+    <div class="fig-grid">
+      <div class="card fig-card">
+        <h3>Figure 1. English Packets Beat Paired Spanish Packets on Every Front-Door Check</h3>
+        <img src="figures/Figure_1_Parity_Gap.png" alt="Figure 1 dumbbell chart of paired English vs Spanish parity">
+        <div class="fig-meta">
+          <span>Paired dumbbell plot across 963 registration pairs (683 districts).</span>
+          <span><a href="figures/Figure_1_Parity_Gap.svg" download>Download SVG</a> · <a href="figures/Figure_1_Parity_Gap.png" download>Download PNG</a></span>
+        </div>
+      </div>
+      <div class="card fig-card">
+        <h3>Figure 2. Untranslated Pages Inside Spanish Packets Centered on Legal, Health, and Rights Forms</h3>
+        <img src="figures/Figure_2_Embedded_English_Pages.png" alt="Figure 2 two-panel chart of embedded English pages">
+        <div class="fig-meta">
+          <span>Panel A: 27% of all 963 packets include English pages. Panel B: share of those 262 packets per form type.</span>
+          <span><a href="figures/Figure_2_Embedded_English_Pages.svg" download>Download SVG</a> · <a href="figures/Figure_2_Embedded_English_Pages.png" download>Download PNG</a></span>
+        </div>
+      </div>
+      <div class="card fig-card">
+        <h3>Figure 3. Small Districts Left More Pages in English; Very Large Districts Mislabeled More Spanish Files</h3>
+        <img src="figures/Figure_3_Scale_Paradox.png" alt="Figure 3 crossover plot by NCES district size">
+        <div class="fig-meta">
+          <span>District-scale crossover across 907 NCES-matched pairs.</span>
+          <span><a href="figures/Figure_3_Scale_Paradox.svg" download>Download SVG</a> · <a href="figures/Figure_3_Scale_Paradox.png" download>Download PNG</a></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GET THE DATA -->
+<section class="alt" id="data">
+  <div class="wrap">
+    <div class="kicker">Open Data &amp; Reproducibility</div>
+    <h2>Get the data</h2>
+    <p class="sublead">All audit tables are clean UTF-8 CSVs under CC BY 4.0; inspection and verification scripts are MIT licensed. Raw third-party district PDFs are not redistributed.</p>
+
+    <div class="dl-grid">
+      <div class="dl-card">
+        <h4>pair_parity_audit.csv</h4>
+        <p>All 963 paired English–Spanish registration packets (683 districts) with NCES LEAIDs, source URLs, SHA-256 hashes, and deterministic audit flags.</p>
+        <a href="https://raw.githubusercontent.com/devanwaltonai-blip/k12-registration-parity-dataset/main/data/pair_parity_audit.csv" target="_blank" rel="noopener">Download CSV ↗</a>
+      </div>
+      <div class="dl-card">
+        <h4>embedded_english_pages_summary.csv</h4>
+        <p>Page-level audit of all 796 embedded English-only pages inside Spanish packets with page numbers, indicator ratios, and matched civil-rights domains.</p>
+        <a href="https://raw.githubusercontent.com/devanwaltonai-blip/k12-registration-parity-dataset/main/data/embedded_english_pages_summary.csv" target="_blank" rel="noopener">Download CSV ↗</a>
+      </div>
+      <div class="dl-card">
+        <h4>supplemental_gateways.csv</h4>
+        <p>120 supplemental records: 75 transfer/school choice pairs (including Vermont), 27 charter pairs, and 18 single-file unified bilingual PDFs.</p>
+        <a href="https://raw.githubusercontent.com/devanwaltonai-blip/k12-registration-parity-dataset/main/data/supplemental_gateways.csv" target="_blank" rel="noopener">Download CSV ↗</a>
+      </div>
+      <div class="dl-card">
+        <h4>state_summary.csv</h4>
+        <p>Aggregated parity counts and percentages across all 49 states and the District of Columbia.</p>
+        <a href="https://raw.githubusercontent.com/devanwaltonai-blip/k12-registration-parity-dataset/main/data/state_summary.csv" target="_blank" rel="noopener">Download CSV ↗</a>
+      </div>
+      <div class="dl-card">
+        <h4>statistical_robustness.csv</h4>
+        <p>Exact paired McNemar binomial tests across full (963), 1-pair-per-district (683), excl. NY (791), and excl. NY &amp; CA (649) subsets.</p>
+        <a href="https://raw.githubusercontent.com/devanwaltonai-blip/k12-registration-parity-dataset/main/data/statistical_robustness.csv" target="_blank" rel="noopener">Download CSV ↗</a>
+      </div>
+      <div class="dl-card">
+        <h4>authoring_tool_summary.csv</h4>
+        <p>Breakdown of screen-reader mislabeling, structural tagging, and fillability by PDF authoring tool (Word, Adobe, Scanners, Chrome).</p>
+        <a href="https://raw.githubusercontent.com/devanwaltonai-blip/k12-registration-parity-dataset/main/data/authoring_tool_summary.csv" target="_blank" rel="noopener">Download CSV ↗</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-bottom:10px;">Quickstart in Python</h3>
+<pre class="codebox">git clone https://github.com/devanwaltonai-blip/k12-registration-parity-dataset.git
+cd k12-registration-parity-dataset
+python3 verify.py   # verifies all 963 pairs, 683 districts, and headline counts offline</pre>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO CITE -->
+<section id="cite">
+  <div class="wrap">
+    <div class="kicker">Citation &amp; Provenance</div>
+    <h2>How to cite this dataset</h2>
+    <div class="cite-grid">
+      <div class="card">
+        <div class="copy-row">
+          <strong style="font-size:14px;">APA 7th</strong>
+          <button class="copy-btn" data-copy="apaText">Copy APA</button>
+        </div>
+        <p id="apaText" style="font-size:14px;color:var(--ink-2);margin:0 0 18px;">
+          Walton, D. (2026). <em>Beyond "Spanish Available": U.S. K–12 School Registration Parity Dataset</em> (Version 1.0.0) [Data set]. Zenodo. https://github.com/devanwaltonai-blip/k12-registration-parity-dataset
+        </p>
+
+        <div class="copy-row">
+          <strong style="font-size:14px;">BibTeX</strong>
+          <button class="copy-btn" data-copy="bibText">Copy BibTeX</button>
+        </div>
+<pre class="codebox" id="bibText">@dataset{walton2026registrationparity,
+  author       = {Walton, Devan},
+  title        = {Beyond "Spanish Available": U.S. K-12 School Registration Parity Dataset},
+  year         = {2026},
+  version      = {1.0.0},
+  publisher    = {Zenodo},
+  url          = {https://github.com/devanwaltonai-blip/k12-registration-parity-dataset}
+}</pre>
+      </div>
+
+      <div class="card">
+        <h3 style="margin-bottom:12px;">Metadata</h3>
+        <div class="metric-line"><span>Author</span><strong>Devan Walton</strong></div>
+        <div class="metric-line"><span>Affiliation</span><strong>University at Albany</strong></div>
+        <div class="metric-line"><span>ORCID</span><a class="mono" href="https://orcid.org/0009-0009-4905-7976" target="_blank" rel="noopener">0009-0009-4905-7976</a></div>
+        <div class="metric-line"><span>Version</span><strong>1.0.0 (Dec 2026)</strong></div>
+        <div class="metric-line"><span>Data License</span><strong>CC BY 4.0</strong></div>
+        <div class="metric-line"><span>Code License</span><strong>MIT</strong></div>
+        <div class="metric-line"><span>Zenodo DOI</span><span id="doiSlot" class="mono">Pending v1.0.0 release</span></div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:22px;">
+      <h3>Scope, Privacy, and Limits</h3>
+      <p style="margin:0;font-size:14.5px;color:var(--ink-2);">
+        This dataset is a convenience archive of publicly downloadable registration PDFs observed in December 2026. It measures within-district parity across public PDFs and does not observe login-gated online portals, phone interpretation, or in-person front-desk assistance. No copyrighted third-party PDFs or raw text snippets are redistributed. Every metric is deterministic and reproducible from the scripts in <code>scripts/</code>; no AI or LLM coders were used.
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-inner">
+    <span>Beyond "Spanish Available" · Devan Walton (University at Albany) · ORCID <a href="https://orcid.org/0009-0009-4905-7976" target="_blank" rel="noopener">0009-0009-4905-7976</a></span>
+    <span><a href="https://github.com/devanwaltonai-blip/k12-registration-parity-dataset" target="_blank" rel="noopener">GitHub</a> · <a href="#top">Back to top ↑</a></span>
+  </div>
+</footer>
+
+<script>
+// 1. Real Packets Tabs
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.case-panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(btn.dataset.tab).classList.add('active');
+  });
+});
+
+// 2. Copy Citation Buttons
+document.querySelectorAll('.copy-btn[data-copy]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const txt = document.getElementById(btn.dataset.copy).innerText;
+    navigator.clipboard.writeText(txt).then(() => {
+      const orig = btn.textContent;
+      btn.textContent = 'Copied!';
+      setTimeout(() => btn.textContent = orig, 1500);
+    });
+  });
+});
+
+// 3. U.S. 12-column Tile Grid coordinates (row 1..8, col 1..12)
+const TILE_POS = {
+  AK:[1,1], ME:[1,12],
+  VT:[2,11], NH:[2,12],
+  WA:[3,2], ID:[3,3], MT:[3,4], ND:[3,5], MN:[3,6], WI:[3,8], MI:[3,9], NY:[3,10], MA:[3,11], RI:[3,12],
+  OR:[4,2], NV:[4,3], WY:[4,4], SD:[4,5], IA:[4,6], IL:[4,7], IN:[4,8], OH:[4,9], PA:[4,10], NJ:[4,11], CT:[4,12],
+  CA:[5,2], UT:[5,3], CO:[5,4], NE:[5,5], MO:[5,6], KY:[5,7], WV:[5,8], VA:[5,9], MD:[5,10], DE:[5,11],
+  AZ:[6,3], NM:[6,4], KS:[6,5], AR:[6,6], TN:[6,7], NC:[6,8], SC:[6,9], DC:[6,10],
+  OK:[7,5], LA:[7,6], MS:[7,7], AL:[7,8], GA:[7,9],
+  HI:[8,1], TX:[8,5], FL:[8,10]
+};
+
+let SITE = null;
+let FILTERED = [];
+let PAGE = 1;
+const PER_PAGE = 12;
+
+function tileClass(pairs) {
+  if (!pairs) return 't0';
+  if (pairs <= 5) return 't1';
+  if (pairs <= 19) return 't2';
+  if (pairs <= 49) return 't3';
+  return 't4';
+}
+
+function renderMap() {
+  const grid = document.getElementById('tileGrid');
+  grid.innerHTML = '';
+  for (const [st, [r, c]] of Object.entries(TILE_POS)) {
+    const info = SITE.states[st];
+    const n = info ? info.pairs : 0;
+    const btn = document.createElement('button');
+    btn.className = 'tile ' + tileClass(n);
+    btn.style.gridRow = r;
+    btn.style.gridColumn = c;
+    btn.dataset.state = st;
+    btn.innerHTML = `<span>${st}</span><small>${n || 'ch'}</small>`;
+    btn.title = info ? `${st}: ${n} registration pairs (${info.districts} districts)` : `${st}: 4 transfer/choice pairs (supplemental)`;
+    btn.addEventListener('click', () => selectState(st));
+    grid.appendChild(btn);
+  }
+}
+
+function selectState(st) {
+  document.querySelectorAll('.tile').forEach(t => t.classList.toggle('active', t.dataset.state === st));
+  const title = document.getElementById('sdTitle');
+  const body = document.getElementById('sdBody');
+  const clearBtn = document.getElementById('clearStateBtn');
+  if (!st) {
+    title.textContent = 'All 49 States + D.C.';
+    clearBtn.style.display = 'none';
+    body.innerHTML = 'Click a state tile on the left to inspect its exact pair count, screen-reader mislabeling rate, embedded English-page rate, and fillability parity—and filter the district explorer below.';
+    document.getElementById('stSelect').value = '';
+    applyFilters();
+    return;
+  }
+  clearBtn.style.display = 'inline-block';
+  const info = SITE.states[st];
+  if (!info) {
+    title.textContent = `${st} (Supplemental Choice Sample)`;
+    body.innerHTML = `<p style="margin:0;">Vermont contributes 4 K–8 school choice pairs in <code>data/supplemental_gateways.csv</code> (kept separate from the 963 general registration pairs).</p>`;
+    return;
+  }
+  title.textContent = `${st} · ${info.pairs} pairs across ${info.districts} districts`;
+  body.innerHTML = `
+    <div class="metric-line"><span>Pairs with ≥1 Spanish gap</span><strong>${info.any_spanish_gap_pct}% (${info.any_spanish_gap_count}/${info.pairs})</strong></div>
+    <div class="metric-line"><span>Spanish mislabeled /Lang = EN</span><strong>${info.es_mislabeled_en_pct}% (${info.es_mislabeled_en_count})</strong></div>
+    <div class="metric-line"><span>Spanish embeds English pages</span><strong>${info.es_embedded_en_pct}% (${info.es_embedded_en_count})</strong></div>
+    <div class="metric-line"><span>Digitally fillable (EN vs. ES)</span><strong>${info.en_fillable_pct}% vs. ${info.es_fillable_pct}%</strong></div>
+    <div class="metric-line"><span>Passes all 4 WCAG basics (EN vs. ES)</span><strong>${info.en_wcag4_pct}% vs. ${info.es_wcag4_pct}%</strong></div>
+    <p style="margin:12px 0 0;"><a href="#browse">Jump to filtered ${st} packets ↓</a></p>
+  `;
+  document.getElementById('stSelect').value = st;
+  applyFilters();
+}
+
+function applyFilters() {
+  const q = document.getElementById('qInput').value.trim().toLowerCase();
+  const st = document.getElementById('stSelect').value;
+  const sz = document.getElementById('szSelect').value;
+  const gp = document.getElementById('gapSelect').value;
+  const tl = document.getElementById('toolSelect').value;
+
+  FILTERED = SITE.rows.filter(r => {
+    if (st && r.st !== st) return false;
+    if (sz && r.sz !== sz) return false;
+    if (tl) {
+      if (tl === 'other') {
+        if (['ms_office','adobe','scanner_copier','google_chrome'].includes(r.tl)) return false;
+      } else if (r.tl !== tl) return false;
+    }
+    if (gp === 'any' && !r.gap) return false;
+    if (gp === 'lang' && r.sl !== 'en') return false;
+    if (gp === 'leak' && !r.lk) return false;
+    if (gp === 'fill' && !(r.ef === 1 && r.sf === 0)) return false;
+    if (gp === 'stale' && !(r.syd !== null && r.syd > 0)) return false;
+    if (gp === 'clean' && r.gap) return false;
+    if (q && !(r.d.toLowerCase().includes(q) || r.st.toLowerCase().includes(q) || r.id.toLowerCase().includes(q))) return false;
+    return true;
+  });
+  PAGE = 1;
+  renderTable();
+}
+
+function renderTable() {
+  const tb = document.getElementById('explorerBody');
+  const start = (PAGE - 1) * PER_PAGE;
+  const slice = FILTERED.slice(start, start + PER_PAGE);
+  if (!slice.length) {
+    tb.innerHTML = '<tr><td colspan="6" style="text-align:center;color:var(--muted);padding:24px;">No matching registration packets.</td></tr>';
+  } else {
+    tb.innerHTML = slice.map(r => {
+      const flags = [];
+      if (r.sl === 'en') flags.push('<span class="pill pill-warn">ES labeled EN</span>');
+      if (r.lk) flags.push(`<span class="pill pill-warn">${r.lkp} EN page${r.lkp>1?'s':''}</span>`);
+      if (r.ef === 1 && r.sf === 0) flags.push('<span class="pill pill-warn">EN-only fillable</span>');
+      if (r.syd !== null && r.syd > 0) flags.push(`<span class="pill pill-warn">ES ${r.syd}yr older</span>`);
+      if (!flags.length) flags.push('<span class="pill pill-ok">No flagged gap</span>');
+      const link = r.url ? `<a href="${r.url}" target="_blank" rel="noopener" style="font-size:11.5px;color:var(--muted);">source ↗</a>` : '';
+      const szShort = r.sc ? `${r.sc} sch.` : '—';
+      const fillStr = `${r.ef ? r.ew : '0'} / ${r.sf ? r.sw : '0'}`;
+      return `<tr>
+        <td><strong>${r.d}</strong> <span style="color:var(--muted)">(${r.st})</span><br><span class="mono" style="font-size:11.5px;color:var(--muted);">${r.id}</span> ${link}</td>
+        <td>${szShort}</td>
+        <td class="mono">${r.ep} / ${r.sp}</td>
+        <td class="mono">${r.el} / <span class="${r.sl==='en'?'bad':(r.sl==='es'?'good':'')}">${r.sl}</span></td>
+        <td class="mono">${fillStr}</td>
+        <td>${flags.join('')}</td>
+      </tr>`;
+    }).join('');
+  }
+  const maxP = Math.max(1, Math.ceil(FILTERED.length / PER_PAGE));
+  document.getElementById('pagerInfo').textContent = `Showing ${FILTERED.length ? start+1 : 0}–${Math.min(start+PER_PAGE, FILTERED.length)} of ${FILTERED.length} packets (page ${PAGE} of ${maxP})`;
+  document.getElementById('prevBtn').disabled = PAGE <= 1;
+  document.getElementById('nextBtn').disabled = PAGE >= maxP;
+}
+
+document.getElementById('clearStateBtn').addEventListener('click', () => selectState(''));
+document.getElementById('prevBtn').addEventListener('click', () => { if (PAGE > 1) { PAGE--; renderTable(); } });
+document.getElementById('nextBtn').addEventListener('click', () => { const m = Math.ceil(FILTERED.length/PER_PAGE); if (PAGE < m) { PAGE++; renderTable(); } });
+['qInput','stSelect','szSelect','gapSelect','toolSelect'].forEach(id => {
+  document.getElementById(id).addEventListener('input', applyFilters);
+  document.getElementById(id).addEventListener('change', applyFilters);
+});
+document.getElementById('resetBtn').addEventListener('click', () => {
+  document.getElementById('qInput').value = '';
+  document.getElementById('stSelect').value = '';
+  document.getElementById('szSelect').value = '';
+  document.getElementById('gapSelect').value = '';
+  document.getElementById('toolSelect').value = '';
+  document.querySelectorAll('.tile').forEach(t => t.classList.remove('active'));
+  selectState('');
+});
+
+fetch('data/site_data.json').then(r => r.json()).then(data => {
+  SITE = data;
+  const sel = document.getElementById('stSelect');
+  Object.keys(SITE.states).sort().forEach(st => {
+    const opt = document.createElement('option');
+    opt.value = st;
+    opt.textContent = `${st} (${SITE.states[st].pairs})`;
+    sel.appendChild(opt);
+  });
+  renderMap();
+  applyFilters();
+}).catch(err => {
+  document.getElementById('explorerBody').innerHTML = `<tr><td colspan="6" style="padding:20px;color:#B43C18;">Could not load data/site_data.json (serve via GitHub Pages or local HTTP server).</td></tr>`;
+});
+</script>
+</body>
+</html>
