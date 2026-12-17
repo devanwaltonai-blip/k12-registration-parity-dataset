@@ -4,7 +4,7 @@
 [![Interactive Explorer](https://img.shields.io/badge/Interactive%20Site-GitHub%20Pages-1F4E79)](https://devanwaltonai-blip.github.io/k12-registration-parity-dataset/)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![Code License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
-[![ORCID](https://img.shields.io/badge/ORCID-0009-0009-4905-7976-A6CE39.svg)](https://orcid.org/0009-0009-4905-7976)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0009--4905--7976-A6CE39.svg)](https://orcid.org/0009-0009-4905-7976)
 
 **Explore the interactive dataset, U.S. state map, and searchable 683-district table:**  
 👉 **[https://devanwaltonai-blip.github.io/k12-registration-parity-dataset/](https://devanwaltonai-blip.github.io/k12-registration-parity-dataset/)**
