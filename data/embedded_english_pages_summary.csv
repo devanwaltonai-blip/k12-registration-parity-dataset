@@ -1,0 +1,797 @@
+record,district,state,es_pages,page_num,extraction_method,word_tokens,en_indicator_hits,es_indicator_hits,en_indicator_ratio,matched_domains
+GA6C763EEC,CLARKSVILLE SCHOOL DISTRICT,AR,21,1,PDF text,219,28,0,1.0,
+GA6C763EEC,CLARKSVILLE SCHOOL DISTRICT,AR,21,21,PDF text,181,25,0,1.0,signature_attestation
+L7F20537C8,Hot Springs School District,AR,15,5,PDF text,183,77,0,1.0,signature_attestation|records_ferpa|medicaid_billing
+L7F20537C8,Hot Springs School District,AR,15,7,PDF text,293,41,0,1.0,
+L7F20537C8,Hot Springs School District,AR,15,10,PDF text,484,165,0,1.0,signature_attestation|media_directory
+L7F20537C8,Hot Springs School District,AR,15,11,PDF text,510,174,1,0.994,signature_attestation
+R0F81B4D64,Hot Springs School District,AR,17,5,PDF text,183,77,0,1.0,signature_attestation|records_ferpa|medicaid_billing
+R0F81B4D64,Hot Springs School District,AR,17,9,PDF text,293,41,0,1.0,
+R0F81B4D64,Hot Springs School District,AR,17,12,PDF text,484,165,0,1.0,signature_attestation|media_directory
+R0F81B4D64,Hot Springs School District,AR,17,13,PDF text,510,174,1,0.994,signature_attestation
+G357695087,RIVERCREST SCHOOL DISTRICT,AR,13,13,PDFKit or Vision OCR,174,27,0,1.0,signature_attestation
+GECA6665C8,RIVERCREST SCHOOL DISTRICT,AR,13,7,PDF text,355,69,0,1.0,health_immunization
+RE6673C86C,Litchfield Elementary School District 79,AZ,12,12,PDF text,249,106,0,1.0,signature_attestation
+GF737F4384,Pearce Elementary School District,AZ,9,9,PDFKit or Vision OCR,176,49,0,1.0,signature_attestation|health_immunization
+R7D54CA17B,Saddle Mountain Unified School District 90,AZ,14,2,PDF text,293,35,0,1.0,
+R7D54CA17B,Saddle Mountain Unified School District 90,AZ,14,14,PDF text,365,106,0,1.0,
+N9E37D47EB,Tempe Elementary School District,AZ,14,6,PDF text,410,147,0,1.0,signature_attestation
+N9E37D47EB,Tempe Elementary School District,AZ,14,7,PDF text,499,196,0,1.0,signature_attestation
+N9E37D47EB,Tempe Elementary School District,AZ,14,8,PDF text,193,62,0,1.0,signature_attestation|records_ferpa
+N9E37D47EB,Tempe Elementary School District,AZ,14,9,PDF text,260,75,0,1.0,signature_attestation|records_ferpa
+R16E3CCDBC,Tolleson Elementary School District 17,AZ,10,5,PDF text,413,139,0,1.0,signature_attestation|health_immunization
+R16E3CCDBC,Tolleson Elementary School District 17,AZ,10,10,PDF text,205,75,0,1.0,signature_attestation|records_ferpa|health_immunization
+RA8E01A1B7,Wilson School District 7,AZ,15,6,PDF text,408,146,0,1.0,media_directory
+RA8E01A1B7,Wilson School District 7,AZ,15,7,PDF text,439,134,0,1.0,media_directory
+RA8E01A1B7,Wilson School District 7,AZ,15,8,PDF text,467,152,0,1.0,media_directory
+RA8E01A1B7,Wilson School District 7,AZ,15,9,PDF text,131,52,0,1.0,media_directory
+RA8E01A1B7,Wilson School District 7,AZ,15,10,PDF text,146,58,0,1.0,signature_attestation|media_directory
+RA8E01A1B7,Wilson School District 7,AZ,15,15,PDF text,220,88,0,1.0,signature_attestation|records_ferpa|health_immunization
+RA202DC855,Yuma Union High School District,AZ,18,16,PDF text,86,36,0,1.0,records_ferpa|housing_mckinney
+KB6DD0152E,Anderson Valley Unified School District,CA,5,3,PDFKit or Vision OCR,146,58,0,1.0,signature_attestation|health_immunization
+KB6DD0152E,Anderson Valley Unified School District,CA,5,5,PDFKit or Vision OCR,119,47,0,1.0,
+HA507177B3,Antioch Unified,CA,8,4,PDF text,224,71,3,0.959,signature_attestation
+HA507177B3,Antioch Unified,CA,8,6,PDF text,361,143,6,0.96,signature_attestation
+HA507177B3,Antioch Unified,CA,8,7,PDF text,163,59,2,0.967,signature_attestation
+R7B377B0C0,Banta Unified,CA,15,11,PDF text,424,170,0,1.0,signature_attestation|language_hls|media_directory
+R7B377B0C0,Banta Unified,CA,15,13,PDF text,131,57,2,0.966,signature_attestation|records_ferpa|health_immunization
+RFD55FFE68,Banta Unified,CA,19,11,PDF text,424,170,0,1.0,signature_attestation|language_hls|media_directory
+RFD55FFE68,Banta Unified,CA,19,13,PDF text,266,85,4,0.955,health_immunization
+RFD55FFE68,Banta Unified,CA,19,14,PDF text,251,66,0,1.0,signature_attestation|health_immunization
+RFD55FFE68,Banta Unified,CA,19,17,PDF text,131,56,2,0.966,signature_attestation|records_ferpa|health_immunization
+N2A9363352,Berryessa Union School District,CA,30,11,PDF text,502,128,0,1.0,signature_attestation|health_immunization
+N2A9363352,Berryessa Union School District,CA,30,12,PDF text,545,120,0,1.0,health_immunization
+N2A9363352,Berryessa Union School District,CA,30,21,PDFKit or Vision OCR,322,102,1,0.99,signature_attestation|health_immunization
+R80485F133,Berryessa Union School District,CA,24,18,PDF text,447,169,0,1.0,signature_attestation|health_immunization
+R80485F133,Berryessa Union School District,CA,24,22,PDF text,411,127,0,1.0,signature_attestation|health_immunization
+R80485F133,Berryessa Union School District,CA,24,23,PDF text,503,107,1,0.991,housing_mckinney|health_immunization
+JA42C19EDA,Buttonwillow Union Elementary,CA,21,14,PDFKit or Vision OCR,295,79,0,1.0,signature_attestation|health_immunization
+KE05B41398,Camino Union Elementary School District,CA,7,5,PDF text,136,57,5,0.919,signature_attestation|records_ferpa|health_immunization
+KE05B41398,Camino Union Elementary School District,CA,7,6,PDF text,409,147,0,1.0,signature_attestation
+KE05B41398,Camino Union Elementary School District,CA,7,7,PDF text,499,196,0,1.0,signature_attestation
+DD60DAEE86,Capistrano Unified School District,CA,13,13,PDFKit or Vision OCR,391,141,0,1.0,signature_attestation
+K7F509C717,Compton Unified School District,CA,16,9,PDFKit or Vision OCR,257,105,0,1.0,signature_attestation|language_hls
+K7F509C717,Compton Unified School District,CA,16,14,PDFKit or Vision OCR,145,43,0,1.0,signature_attestation
+K7F509C717,Compton Unified School District,CA,16,15,PDFKit or Vision OCR,355,106,0,1.0,
+D8E7E408B4,Del Norte Unified School District,CA,28,25,PDF text,410,147,0,1.0,signature_attestation
+D8E7E408B4,Del Norte Unified School District,CA,28,26,PDF text,499,196,0,1.0,signature_attestation
+DB2178A2A0,Del Norte Unified School District,CA,31,23,PDF text,410,147,0,1.0,signature_attestation
+DB2178A2A0,Del Norte Unified School District,CA,31,24,PDF text,499,196,0,1.0,signature_attestation
+D877D7ED80,East Side Union High School District,CA,14,12,PDF text,623,173,0,1.0,language_hls
+H3786FEAEE,Galt Joint Union Elementary School District,CA,12,5,PDFKit or Vision OCR,279,77,0,1.0,signature_attestation|health_immunization
+R543D84900,Gilroy Unified School District,CA,17,11,PDFKit or Vision OCR,584,136,0,1.0,health_immunization
+R543D84900,Gilroy Unified School District,CA,17,12,PDFKit or Vision OCR,517,146,0,1.0,signature_attestation|health_immunization
+R543D84900,Gilroy Unified School District,CA,17,13,PDF text,269,85,4,0.955,health_immunization
+R543D84900,Gilroy Unified School District,CA,17,14,PDF text,272,76,0,1.0,signature_attestation|health_immunization
+R543D84900,Gilroy Unified School District,CA,17,15,PDF text,135,36,4,0.9,
+R543D84900,Gilroy Unified School District,CA,17,16,PDF text,251,99,0,1.0,signature_attestation|health_immunization
+R6544D2C08,Inglewood Unified,CA,26,13,PDF text,386,94,0,1.0,health_immunization
+R6544D2C08,Inglewood Unified,CA,26,14,PDF text,202,78,1,0.987,signature_attestation|health_immunization
+R6544D2C08,Inglewood Unified,CA,26,15,PDF text,921,210,1,0.995,health_immunization
+R887A4735F,Inglewood Unified,CA,26,13,PDF text,386,94,0,1.0,health_immunization
+R887A4735F,Inglewood Unified,CA,26,14,PDF text,203,78,1,0.987,signature_attestation|health_immunization
+R887A4735F,Inglewood Unified,CA,26,15,PDF text,921,210,1,0.995,health_immunization
+N27A3097C7,Los Angeles Unified School District,CA,47,19,PDF text,317,136,3,0.978,
+N27A3097C7,Los Angeles Unified School District,CA,47,20,PDF text,207,74,2,0.974,signature_attestation
+N27A3097C7,Los Angeles Unified School District,CA,47,41,PDF text,123,14,0,1.0,
+F6432F6EC9,Luther Burbank,CA,10,9,PDF text,386,105,0,1.0,signature_attestation|health_immunization
+H7DA43CBA7,Luther Burbank,CA,9,6,PDF text,129,21,0,1.0,signature_attestation
+H7DA43CBA7,Luther Burbank,CA,9,8,PDF text,386,105,0,1.0,signature_attestation|health_immunization
+RC0B60DBC6,McSwain Union Elementary School District,CA,9,8,PDF text,269,86,4,0.956,health_immunization
+RC0B60DBC6,McSwain Union Elementary School District,CA,9,9,PDF text,270,76,0,1.0,signature_attestation|health_immunization
+HE5BC3FF5A,Mother Lode Union Elementary,CA,10,10,PDF text,213,18,4,0.818,
+R2115518B6,Pasadena Unified School District,CA,19,8,PDF text,349,79,0,1.0,health_immunization
+R2115518B6,Pasadena Unified School District,CA,19,9,PDF text,713,164,0,1.0,health_immunization
+R2115518B6,Pasadena Unified School District,CA,19,10,PDF text,307,66,0,1.0,health_immunization
+R3FBE08342,Rialto Unified School District,CA,10,10,PDFKit or Vision OCR,332,46,8,0.852,health_immunization
+N8C8BA5D01,Robla School District,CA,16,6,PDF text,340,125,0,1.0,signature_attestation
+N8C8BA5D01,Robla School District,CA,16,8,PDF text,282,112,0,1.0,signature_attestation|language_hls
+N8C8BA5D01,Robla School District,CA,16,10,PDF text,332,101,0,1.0,signature_attestation|housing_mckinney
+N8C8BA5D01,Robla School District,CA,16,12,PDF text,336,126,0,1.0,signature_attestation|health_immunization|media_directory
+N8C8BA5D01,Robla School District,CA,16,13,PDF text,266,85,4,0.955,health_immunization
+N8C8BA5D01,Robla School District,CA,16,14,PDF text,269,76,0,1.0,signature_attestation|health_immunization
+N8C8BA5D01,Robla School District,CA,16,16,PDF text,306,11,0,1.0,
+R66767AC0D,Semitropic Elementary School District,CA,6,4,PDFKit or Vision OCR,445,169,0,1.0,signature_attestation|health_immunization
+K95858C243,Tracy Unified School District,CA,20,19,PDFKit or Vision OCR,290,79,0,1.0,signature_attestation|health_immunization
+KF505525B1,Tracy Unified School District,CA,18,18,PDFKit or Vision OCR,290,79,0,1.0,signature_attestation|health_immunization
+DDBAA239BE,Twin Rivers Unified School District,CA,18,9,PDF text,504,161,0,1.0,signature_attestation
+DDBAA239BE,Twin Rivers Unified School District,CA,18,13,PDF text,445,129,1,0.992,health_immunization
+DDBAA239BE,Twin Rivers Unified School District,CA,18,14,PDF text,458,121,0,1.0,health_immunization
+H86C3960BA,Granada School District No. Re-1,CO,18,3,PDFKit or Vision OCR,427,149,0,1.0,
+H86C3960BA,Granada School District No. Re-1,CO,18,4,PDFKit or Vision OCR,343,84,0,1.0,
+H86C3960BA,Granada School District No. Re-1,CO,18,5,PDFKit or Vision OCR,374,118,0,1.0,
+H86C3960BA,Granada School District No. Re-1,CO,18,6,PDFKit or Vision OCR,377,115,0,1.0,media_directory
+H86C3960BA,Granada School District No. Re-1,CO,18,7,PDFKit or Vision OCR,192,74,0,1.0,signature_attestation|media_directory
+H86C3960BA,Granada School District No. Re-1,CO,18,8,PDFKit or Vision OCR,285,121,0,1.0,signature_attestation|media_directory
+H86C3960BA,Granada School District No. Re-1,CO,18,18,PDFKit or Vision OCR,216,57,1,0.983,language_hls
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,3,PDFKit or Vision OCR,373,128,0,1.0,
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,4,PDFKit or Vision OCR,332,79,1,0.988,
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,5,PDFKit or Vision OCR,374,118,0,1.0,
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,6,PDFKit or Vision OCR,377,118,0,1.0,media_directory
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,7,PDFKit or Vision OCR,192,74,0,1.0,signature_attestation|media_directory
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,8,PDFKit or Vision OCR,285,121,0,1.0,signature_attestation|media_directory
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,17,PDFKit or Vision OCR,311,99,0,1.0,
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,18,PDFKit or Vision OCR,298,90,0,1.0,
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,19,PDFKit or Vision OCR,361,108,0,1.0,health_immunization
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,20,PDFKit or Vision OCR,409,154,0,1.0,
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,21,PDFKit or Vision OCR,395,92,0,1.0,
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,22,PDFKit or Vision OCR,416,122,0,1.0,health_immunization
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,23,PDFKit or Vision OCR,312,116,0,1.0,
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,24,PDFKit or Vision OCR,386,138,0,1.0,
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,25,PDFKit or Vision OCR,362,127,0,1.0,signature_attestation|health_immunization
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,26,PDFKit or Vision OCR,346,136,0,1.0,
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,27,PDFKit or Vision OCR,258,85,1,0.988,
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,28,PDFKit or Vision OCR,481,185,0,1.0,
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,29,PDFKit or Vision OCR,111,52,0,1.0,signature_attestation
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,31,PDFKit or Vision OCR,97,40,0,1.0,signature_attestation
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,35,PDFKit or Vision OCR,272,75,0,1.0,signature_attestation
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,37,PDFKit or Vision OCR,70,29,0,1.0,signature_attestation
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,39,PDFKit or Vision OCR,210,82,0,1.0,signature_attestation
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,42,PDFKit or Vision OCR,272,78,1,0.987,language_hls
+H8B0AB9BB5,Granada School District No. Re-1,CO,44,43,PDFKit or Vision OCR,445,115,0,1.0,signature_attestation|health_immunization
+H67CED05FE,Summit School District RE-1,CO,12,2,PDF text,377,144,11,0.929,signature_attestation|health_immunization
+R6A7A852C2,Summit School District RE-1,CO,7,1,PDF text,356,129,11,0.921,signature_attestation|health_immunization
+RFA9145E30,Hamden Public Schools,CT,19,15,PDF text,409,144,0,1.0,signature_attestation|health_immunization
+RFA9145E30,Hamden Public Schools,CT,19,16,PDF text,270,96,0,1.0,signature_attestation|health_immunization
+RFA9145E30,Hamden Public Schools,CT,19,18,PDF text,523,147,0,1.0,signature_attestation
+RC8C004F11,New Milford School District,CT,20,16,PDFKit or Vision OCR,334,107,0,1.0,health_immunization
+RC8C004F11,New Milford School District,CT,20,17,PDFKit or Vision OCR,371,93,0,1.0,signature_attestation|health_immunization
+RC8C004F11,New Milford School District,CT,20,18,PDFKit or Vision OCR,275,87,0,1.0,signature_attestation|health_immunization
+RC8C004F11,New Milford School District,CT,20,19,PDFKit or Vision OCR,640,155,0,1.0,signature_attestation|health_immunization
+RC8C004F11,New Milford School District,CT,20,20,PDFKit or Vision OCR,316,111,0,1.0,signature_attestation|health_immunization
+DCB061F556,Newington Public Schools,CT,14,11,PDF text,566,150,18,0.893,health_immunization
+DCB061F556,Newington Public Schools,CT,14,12,PDF text,395,78,0,1.0,signature_attestation|health_immunization
+DCB061F556,Newington Public Schools,CT,14,13,PDF text,290,73,0,1.0,signature_attestation|health_immunization
+DCB061F556,Newington Public Schools,CT,14,14,PDF text,592,113,0,1.0,signature_attestation|health_immunization
+K750C7882E,Westbrook Public Schools,CT,30,22,PDFKit or Vision OCR,590,167,15,0.918,signature_attestation|health_immunization|medicaid_billing
+K750C7882E,Westbrook Public Schools,CT,30,23,PDFKit or Vision OCR,373,92,0,1.0,signature_attestation|health_immunization
+K750C7882E,Westbrook Public Schools,CT,30,24,PDFKit or Vision OCR,220,63,0,1.0,signature_attestation|health_immunization
+K750C7882E,Westbrook Public Schools,CT,30,25,PDFKit or Vision OCR,684,134,0,1.0,signature_attestation|health_immunization
+K750C7882E,Westbrook Public Schools,CT,30,26,PDFKit or Vision OCR,247,92,0,1.0,signature_attestation|health_immunization
+F172639B0B,Capital School District,DE,28,10,PDFKit or Vision OCR,538,197,0,1.0,signature_attestation|health_immunization
+F172639B0B,Capital School District,DE,28,11,PDF text,586,145,0,1.0,health_immunization
+F172639B0B,Capital School District,DE,28,12,PDF text,526,138,0,1.0,health_immunization
+F172639B0B,Capital School District,DE,28,13,PDF text,168,35,0,1.0,health_immunization
+F172639B0B,Capital School District,DE,28,14,PDF text,118,20,0,1.0,signature_attestation|health_immunization
+F172639B0B,Capital School District,DE,28,16,PDF text,255,75,2,0.974,signature_attestation
+DA655236C4,Red Clay Consolidated School District,DE,18,11,PDFKit or Vision OCR,565,138,0,1.0,health_immunization
+DA655236C4,Red Clay Consolidated School District,DE,18,12,PDFKit or Vision OCR,227,38,0,1.0,signature_attestation|health_immunization
+DA655236C4,Red Clay Consolidated School District,DE,18,13,PDFKit or Vision OCR,259,37,0,1.0,health_immunization
+DA655236C4,Red Clay Consolidated School District,DE,18,14,PDFKit or Vision OCR,119,20,0,1.0,signature_attestation|health_immunization
+DA655236C4,Red Clay Consolidated School District,DE,18,15,PDFKit or Vision OCR,465,124,0,1.0,health_immunization
+DA655236C4,Red Clay Consolidated School District,DE,18,16,PDFKit or Vision OCR,226,40,0,1.0,signature_attestation|health_immunization
+DA655236C4,Red Clay Consolidated School District,DE,18,17,PDFKit or Vision OCR,240,34,0,1.0,health_immunization
+DA655236C4,Red Clay Consolidated School District,DE,18,18,PDFKit or Vision OCR,119,20,0,1.0,signature_attestation|health_immunization
+KE2BA1A35C,Broward County Public Schools,FL,13,11,PDFKit or Vision OCR,85,14,0,1.0,
+KE2BA1A35C,Broward County Public Schools,FL,13,13,PDFKit or Vision OCR,190,35,0,1.0,meal_free_reduced
+RBB71DC0DA,Hendry County School District,FL,22,8,PDFKit or Vision OCR,220,96,0,1.0,media_directory
+RBB71DC0DA,Hendry County School District,FL,22,10,PDFKit or Vision OCR,697,250,0,1.0,signature_attestation|health_immunization
+RBB71DC0DA,Hendry County School District,FL,22,16,PDFKit or Vision OCR,276,93,1,0.989,signature_attestation|health_immunization
+RBB71DC0DA,Hendry County School District,FL,22,19,PDFKit or Vision OCR,75,22,0,1.0,signature_attestation
+FBE7F5BD85,Miami-Dade County Public Schools,FL,12,10,PDF text,46,11,0,1.0,
+K9FBE3000E,Walton County School District,FL,11,6,PDFKit or Vision OCR,612,52,0,1.0,
+K9FBE3000E,Walton County School District,FL,11,7,PDFKit or Vision OCR,53,14,0,1.0,
+N0F6F38629,Chattahoochee County Schools,GA,10,3,PDF text,59,19,5,0.792,
+N0F6F38629,Chattahoochee County Schools,GA,10,4,PDF text,250,78,2,0.975,records_ferpa|health_immunization
+N2FF6C531C,Valdosta City Schools,GA,10,9,PDF text,403,119,0,1.0,signature_attestation|health_immunization
+N2FF6C531C,Valdosta City Schools,GA,10,10,PDF text,349,112,0,1.0,signature_attestation|health_immunization
+F2A45717F6,Cary CCSD 26,IL,15,4,PDF text,165,51,0,1.0,signature_attestation
+F2A45717F6,Cary CCSD 26,IL,15,14,PDF text,427,117,0,1.0,signature_attestation|health_immunization
+NB6A3B7FA2,Chicago Public Schools,IL,10,3,PDFKit or Vision OCR,636,221,26,0.895,signature_attestation|records_ferpa|language_hls
+NB6A3B7FA2,Chicago Public Schools,IL,10,4,PDFKit or Vision OCR,449,47,10,0.825,signature_attestation|records_ferpa|language_hls
+R9261C1E9C,Laraway Community Consolidated School District 70C,IL,21,13,PDFKit or Vision OCR,625,130,1,0.992,signature_attestation|health_immunization
+R9261C1E9C,Laraway Community Consolidated School District 70C,IL,21,14,PDFKit or Vision OCR,600,117,0,1.0,signature_attestation|health_immunization
+R9261C1E9C,Laraway Community Consolidated School District 70C,IL,21,16,PDFKit or Vision OCR,113,32,0,1.0,signature_attestation
+H3741C7B18,Plainfield Community Consolidated School District 202,IL,24,14,PDFKit or Vision OCR,614,123,4,0.969,signature_attestation|health_immunization
+H3741C7B18,Plainfield Community Consolidated School District 202,IL,24,15,PDF text,481,151,1,0.993,signature_attestation|health_immunization
+H3741C7B18,Plainfield Community Consolidated School District 202,IL,24,20,PDF text,317,90,1,0.989,signature_attestation|health_immunization
+H3741C7B18,Plainfield Community Consolidated School District 202,IL,24,21,PDF text,138,28,1,0.966,
+H3741C7B18,Plainfield Community Consolidated School District 202,IL,24,22,PDF text,110,18,1,0.947,
+H3741C7B18,Plainfield Community Consolidated School District 202,IL,24,23,PDF text,526,29,1,0.967,
+H3741C7B18,Plainfield Community Consolidated School District 202,IL,24,24,PDF text,327,24,1,0.96,
+H3F2409218,Plainfield Community Consolidated School District 202,IL,29,16,PDFKit or Vision OCR,614,123,4,0.969,signature_attestation|health_immunization
+H3F2409218,Plainfield Community Consolidated School District 202,IL,29,17,PDF text,481,151,1,0.993,signature_attestation|health_immunization
+H3F2409218,Plainfield Community Consolidated School District 202,IL,29,19,PDF text,258,77,1,0.987,
+H3F2409218,Plainfield Community Consolidated School District 202,IL,29,20,PDF text,113,33,1,0.971,signature_attestation
+H3F2409218,Plainfield Community Consolidated School District 202,IL,29,21,PDF text,204,65,1,0.985,signature_attestation
+H3F2409218,Plainfield Community Consolidated School District 202,IL,29,22,PDF text,138,28,1,0.966,
+H3F2409218,Plainfield Community Consolidated School District 202,IL,29,23,PDF text,110,18,1,0.947,
+H3F2409218,Plainfield Community Consolidated School District 202,IL,29,24,PDF text,526,29,1,0.967,
+H3F2409218,Plainfield Community Consolidated School District 202,IL,29,25,PDF text,327,24,1,0.96,
+H3F2409218,Plainfield Community Consolidated School District 202,IL,29,29,PDF text,317,90,1,0.989,signature_attestation|health_immunization
+H42E7D39DA,Plainfield Community Consolidated School District 202,IL,27,18,PDFKit or Vision OCR,614,123,4,0.969,signature_attestation|health_immunization
+H42E7D39DA,Plainfield Community Consolidated School District 202,IL,27,19,PDF text,481,151,1,0.993,signature_attestation|health_immunization
+H42E7D39DA,Plainfield Community Consolidated School District 202,IL,27,23,PDF text,317,90,1,0.989,signature_attestation|health_immunization
+H42E7D39DA,Plainfield Community Consolidated School District 202,IL,27,24,PDF text,138,28,1,0.966,
+H42E7D39DA,Plainfield Community Consolidated School District 202,IL,27,25,PDF text,110,18,1,0.947,
+H42E7D39DA,Plainfield Community Consolidated School District 202,IL,27,26,PDF text,934,281,0,1.0,signature_attestation|health_immunization
+H42E7D39DA,Plainfield Community Consolidated School District 202,IL,27,27,PDF text,232,34,0,1.0,signature_attestation
+H6986C4E4C,Plainfield Community Consolidated School District 202,IL,22,16,PDFKit or Vision OCR,614,123,4,0.969,signature_attestation|health_immunization
+H6986C4E4C,Plainfield Community Consolidated School District 202,IL,22,17,PDF text,138,28,1,0.966,
+H6986C4E4C,Plainfield Community Consolidated School District 202,IL,22,18,PDF text,110,18,1,0.947,
+H6986C4E4C,Plainfield Community Consolidated School District 202,IL,22,22,PDF text,317,90,1,0.989,signature_attestation|health_immunization
+H7793FB9FE,Plainfield Community Consolidated School District 202,IL,26,14,PDFKit or Vision OCR,614,123,4,0.969,signature_attestation|health_immunization
+H7793FB9FE,Plainfield Community Consolidated School District 202,IL,26,15,PDF text,481,151,1,0.993,signature_attestation|health_immunization
+H7793FB9FE,Plainfield Community Consolidated School District 202,IL,26,18,PDF text,138,28,1,0.966,
+H7793FB9FE,Plainfield Community Consolidated School District 202,IL,26,19,PDF text,110,18,1,0.947,
+H7793FB9FE,Plainfield Community Consolidated School District 202,IL,26,20,PDF text,233,38,1,0.974,
+H7793FB9FE,Plainfield Community Consolidated School District 202,IL,26,24,PDF text,317,90,1,0.989,signature_attestation|health_immunization
+H7793FB9FE,Plainfield Community Consolidated School District 202,IL,26,25,PDF text,934,281,0,1.0,signature_attestation|health_immunization
+H7793FB9FE,Plainfield Community Consolidated School District 202,IL,26,26,PDF text,232,34,0,1.0,signature_attestation
+N012A956F9,Plainfield Community Consolidated School District 202,IL,26,14,PDFKit or Vision OCR,614,123,4,0.969,signature_attestation|health_immunization
+N012A956F9,Plainfield Community Consolidated School District 202,IL,26,15,PDF text,481,151,1,0.993,signature_attestation|health_immunization
+N012A956F9,Plainfield Community Consolidated School District 202,IL,26,18,PDF text,210,63,1,0.984,meal_free_reduced
+N012A956F9,Plainfield Community Consolidated School District 202,IL,26,19,PDF text,110,18,1,0.947,
+N012A956F9,Plainfield Community Consolidated School District 202,IL,26,20,PDF text,233,38,1,0.974,
+N012A956F9,Plainfield Community Consolidated School District 202,IL,26,24,PDF text,317,90,1,0.989,signature_attestation|health_immunization
+N012A956F9,Plainfield Community Consolidated School District 202,IL,26,25,PDF text,934,281,0,1.0,signature_attestation|health_immunization
+N012A956F9,Plainfield Community Consolidated School District 202,IL,26,26,PDF text,232,34,0,1.0,signature_attestation
+N08496D21C,Plainfield Community Consolidated School District 202,IL,29,14,PDF text,83,22,1,0.957,
+N08496D21C,Plainfield Community Consolidated School District 202,IL,29,16,PDFKit or Vision OCR,614,123,4,0.969,signature_attestation|health_immunization
+N08496D21C,Plainfield Community Consolidated School District 202,IL,29,17,PDF text,481,151,1,0.993,signature_attestation|health_immunization
+N08496D21C,Plainfield Community Consolidated School District 202,IL,29,19,PDF text,258,77,1,0.987,
+N08496D21C,Plainfield Community Consolidated School District 202,IL,29,20,PDF text,113,33,1,0.971,signature_attestation
+N08496D21C,Plainfield Community Consolidated School District 202,IL,29,21,PDF text,204,65,1,0.985,signature_attestation
+N08496D21C,Plainfield Community Consolidated School District 202,IL,29,22,PDF text,210,63,1,0.984,meal_free_reduced
+N08496D21C,Plainfield Community Consolidated School District 202,IL,29,23,PDF text,110,18,1,0.947,
+N08496D21C,Plainfield Community Consolidated School District 202,IL,29,24,PDF text,528,30,1,0.968,
+N08496D21C,Plainfield Community Consolidated School District 202,IL,29,25,PDF text,334,24,1,0.96,
+N08496D21C,Plainfield Community Consolidated School District 202,IL,29,29,PDF text,317,90,1,0.989,signature_attestation|health_immunization
+N2158527FE,Plainfield Community Consolidated School District 202,IL,24,14,PDFKit or Vision OCR,614,123,4,0.969,signature_attestation|health_immunization
+N2158527FE,Plainfield Community Consolidated School District 202,IL,24,15,PDF text,481,151,1,0.993,signature_attestation|health_immunization
+N2158527FE,Plainfield Community Consolidated School District 202,IL,24,20,PDF text,317,90,1,0.989,signature_attestation|health_immunization
+N2158527FE,Plainfield Community Consolidated School District 202,IL,24,21,PDF text,210,63,1,0.984,meal_free_reduced
+N2158527FE,Plainfield Community Consolidated School District 202,IL,24,22,PDF text,110,18,1,0.947,
+N2158527FE,Plainfield Community Consolidated School District 202,IL,24,23,PDF text,528,30,1,0.968,
+N2158527FE,Plainfield Community Consolidated School District 202,IL,24,24,PDF text,334,24,1,0.96,
+HD85611DFF,Moscow Public Schools,KS,23,3,PDF text,276,119,0,1.0,signature_attestation|language_hls
+HD85611DFF,Moscow Public Schools,KS,23,15,PDF text,432,104,2,0.981,signature_attestation|health_immunization
+HD85611DFF,Moscow Public Schools,KS,23,17,PDF text,39,23,0,1.0,signature_attestation
+HD85611DFF,Moscow Public Schools,KS,23,19,PDF text,446,129,0,1.0,signature_attestation
+HD85611DFF,Moscow Public Schools,KS,23,23,PDF text,93,30,0,1.0,signature_attestation|media_directory
+N01C3E6EFB,Hardin County Schools,KY,7,7,PDF text,824,254,1,0.996,housing_mckinney|meal_free_reduced
+N6ABE73F3C,Ludlow Independent Schools,KY,6,6,PDF text,203,77,0,1.0,signature_attestation|records_ferpa|health_immunization
+H6E7DDDCC3,Braintree,MA,29,7,PDFKit or Vision OCR,141,10,0,1.0,
+D3AADA77C5,Danvers Public Schools,MA,23,17,PDFKit or Vision OCR,188,67,0,1.0,signature_attestation|housing_mckinney
+DE9BAD5C5C,Danvers Public Schools,MA,18,16,PDFKit or Vision OCR,188,67,0,1.0,signature_attestation|housing_mckinney
+NCA39D14BE,Dracut Public Schools,MA,16,14,PDFKit or Vision OCR,277,103,0,1.0,signature_attestation|health_immunization
+NCA39D14BE,Dracut Public Schools,MA,16,15,PDFKit or Vision OCR,307,88,0,1.0,language_hls
+RD08C17E0E,New Bedford Public Schools,MA,18,2,PDF text,212,53,1,0.981,records_ferpa|health_immunization
+RFED91E0E5,New Bedford Public Schools,MA,20,2,PDF text,283,75,1,0.987,records_ferpa|housing_mckinney|health_immunization
+R6672ABEE7,Revere Public Schools,MA,26,12,PDF text,189,58,0,1.0,signature_attestation|records_ferpa
+R6672ABEE7,Revere Public Schools,MA,26,13,PDF text,180,67,0,1.0,signature_attestation
+R6672ABEE7,Revere Public Schools,MA,26,23,PDF text,362,130,0,1.0,signature_attestation|housing_mckinney
+RFEAE3F292,Revere Public Schools,MA,25,22,PDF text,358,129,0,1.0,signature_attestation|housing_mckinney
+GCCE232F4A,Lawrence Public Schools,MI,29,9,PDF text,485,176,5,0.972,signature_attestation
+R623461874,Roseville Area Schools,MN,10,10,PDF text,290,87,12,0.879,records_ferpa
+R22F8C8B5A,Helena Public Schools,MT,12,3,PDF text,216,98,0,1.0,signature_attestation|language_hls
+R22F8C8B5A,Helena Public Schools,MT,12,5,PDF text,215,8,0,1.0,language_hls
+R22F8C8B5A,Helena Public Schools,MT,12,8,PDF text,218,8,2,0.8,language_hls
+R22F8C8B5A,Helena Public Schools,MT,12,9,PDF text,431,159,0,1.0,signature_attestation|housing_mckinney
+H11E05A357,Avery County Schools,NC,18,15,PDFKit or Vision OCR,172,64,0,1.0,health_immunization
+H11E05A357,Avery County Schools,NC,18,16,PDFKit or Vision OCR,111,33,0,1.0,signature_attestation
+H11E05A357,Avery County Schools,NC,18,17,PDFKit or Vision OCR,143,35,0,1.0,signature_attestation|health_immunization
+H11E05A357,Avery County Schools,NC,18,18,PDFKit or Vision OCR,358,118,0,1.0,signature_attestation|health_immunization
+F3B2411502,Caswell County Schools,NC,13,8,PDFKit or Vision OCR,154,57,0,1.0,health_immunization
+F3B2411502,Caswell County Schools,NC,13,9,PDFKit or Vision OCR,183,59,0,1.0,signature_attestation|health_immunization
+F3B2411502,Caswell County Schools,NC,13,10,PDFKit or Vision OCR,135,35,0,1.0,signature_attestation|health_immunization
+F3B2411502,Caswell County Schools,NC,13,11,PDFKit or Vision OCR,335,110,0,1.0,
+F3B2411502,Caswell County Schools,NC,13,12,PDFKit or Vision OCR,269,77,0,1.0,signature_attestation|health_immunization|medicaid_billing
+F3B2411502,Caswell County Schools,NC,13,13,PDFKit or Vision OCR,278,108,0,1.0,signature_attestation
+J1085D8827,Caswell County Schools,NC,17,10,PDFKit or Vision OCR,197,47,0,1.0,
+J1085D8827,Caswell County Schools,NC,17,11,PDFKit or Vision OCR,260,109,0,1.0,signature_attestation
+J1085D8827,Caswell County Schools,NC,17,12,PDFKit or Vision OCR,134,45,0,1.0,health_immunization
+J1085D8827,Caswell County Schools,NC,17,13,PDFKit or Vision OCR,168,54,0,1.0,signature_attestation|health_immunization
+J1085D8827,Caswell County Schools,NC,17,15,PDFKit or Vision OCR,336,110,0,1.0,
+J1085D8827,Caswell County Schools,NC,17,16,PDFKit or Vision OCR,251,62,0,1.0,signature_attestation|health_immunization|medicaid_billing
+J1085D8827,Caswell County Schools,NC,17,17,PDFKit or Vision OCR,182,53,0,1.0,signature_attestation
+NC88F571A9,Granville County Schools,NC,19,8,PDFKit or Vision OCR,178,58,0,1.0,signature_attestation|health_immunization
+REE1F08179,Lexington Public Schools,NE,5,5,PDF text,236,85,0,1.0,signature_attestation|records_ferpa|health_immunization
+R83D14226D,Black Horse Pike Regional School District,NJ,13,7,PDF text,193,74,0,1.0,signature_attestation|records_ferpa
+H3CBC0B9C6,Cape May City School District,NJ,15,12,PDFKit or Vision OCR,130,54,0,1.0,
+H3CBC0B9C6,Cape May City School District,NJ,15,13,PDFKit or Vision OCR,240,82,1,0.988,signature_attestation|health_immunization
+H3CBC0B9C6,Cape May City School District,NJ,15,14,PDFKit or Vision OCR,113,18,0,1.0,signature_attestation
+H3CBC0B9C6,Cape May City School District,NJ,15,15,PDFKit or Vision OCR,125,46,0,1.0,signature_attestation|health_immunization
+HA9D016C9E,Cape May City School District,NJ,15,12,PDFKit or Vision OCR,114,19,0,1.0,signature_attestation
+HA9D016C9E,Cape May City School District,NJ,15,13,PDFKit or Vision OCR,114,18,0,1.0,signature_attestation
+HA9D016C9E,Cape May City School District,NJ,15,14,PDFKit or Vision OCR,119,57,0,1.0,
+HA9D016C9E,Cape May City School District,NJ,15,15,PDFKit or Vision OCR,246,104,1,0.99,signature_attestation|health_immunization
+HFAB97E7EA,Cape May City School District,NJ,15,7,PDF text,104,46,0,1.0,signature_attestation|records_ferpa
+HFAB97E7EA,Cape May City School District,NJ,15,11,PDF text,135,54,0,1.0,signature_attestation|health_immunization
+HFAB97E7EA,Cape May City School District,NJ,15,13,PDF text,115,19,0,1.0,signature_attestation
+HFAB97E7EA,Cape May City School District,NJ,15,14,PDF text,111,53,0,1.0,
+HFAB97E7EA,Cape May City School District,NJ,15,15,PDF text,251,100,1,0.99,signature_attestation|health_immunization
+K9853A84CE,Colts Neck Township Schools,NJ,21,19,PDFKit or Vision OCR,177,38,5,0.884,signature_attestation|health_immunization
+KD7D8D689F,Jackson School District,NJ,17,14,PDF text,236,42,0,1.0,health_immunization
+KD7D8D689F,Jackson School District,NJ,17,15,PDF text,76,17,0,1.0,signature_attestation
+H1D754D3EC,Linden Public School District,NJ,18,17,PDF text,387,97,0,1.0,signature_attestation|health_immunization
+H1D754D3EC,Linden Public School District,NJ,18,18,PDF text,983,336,0,1.0,signature_attestation|health_immunization
+H343467FDB,Linden Public School District,NJ,14,13,PDF text,387,97,0,1.0,signature_attestation|health_immunization
+H343467FDB,Linden Public School District,NJ,14,14,PDF text,983,336,0,1.0,signature_attestation|health_immunization
+H558FD9805,Linden Public School District,NJ,14,13,PDF text,387,97,0,1.0,signature_attestation|health_immunization
+H558FD9805,Linden Public School District,NJ,14,14,PDF text,983,336,0,1.0,signature_attestation|health_immunization
+REE535B2BC,Lindenwold Public School District,NJ,21,19,PDF text,394,98,0,1.0,signature_attestation|health_immunization
+REE535B2BC,Lindenwold Public School District,NJ,21,21,PDF text,101,29,0,1.0,signature_attestation|health_immunization
+RCF8DD0784,Mount Holly Township School District,NJ,22,12,PDFKit or Vision OCR,169,58,0,1.0,signature_attestation
+RCF8DD0784,Mount Holly Township School District,NJ,22,21,PDFKit or Vision OCR,293,122,0,1.0,signature_attestation|health_immunization
+RCF8DD0784,Mount Holly Township School District,NJ,22,22,PDFKit or Vision OCR,346,72,2,0.973,signature_attestation|health_immunization
+H62AC0447E,Neptune City School District,NJ,22,14,PDF text,249,54,10,0.844,signature_attestation|health_immunization
+H81BF4B792,Neptune City School District,NJ,15,13,PDF text,229,53,1,0.981,health_immunization
+H81BF4B792,Neptune City School District,NJ,15,15,PDF text,101,47,0,1.0,signature_attestation|records_ferpa
+HBA7C534E8,Neptune City School District,NJ,14,14,PDF text,231,54,1,0.982,signature_attestation|health_immunization
+R10E10A602,North Bergen School District,NJ,16,15,PDF text,108,20,0,1.0,health_immunization
+R10E10A602,North Bergen School District,NJ,16,16,PDF text,101,14,0,1.0,signature_attestation
+R6AA97732B,North Bergen School District,NJ,17,15,PDF text,108,20,0,1.0,health_immunization
+R6AA97732B,North Bergen School District,NJ,17,16,PDF text,101,14,0,1.0,signature_attestation
+R6AA97732B,North Bergen School District,NJ,17,17,PDF text,298,122,0,1.0,signature_attestation|health_immunization
+R26547EE34,Nutley Public School District,NJ,26,15,PDFKit or Vision OCR,366,84,0,1.0,signature_attestation|health_immunization
+R26547EE34,Nutley Public School District,NJ,26,18,PDF text,62,21,0,1.0,
+R00C1535F5,ORANGE BOARD OF EDUCATION School District,NJ,13,11,PDF text,396,94,0,1.0,signature_attestation|health_immunization
+R00C1535F5,ORANGE BOARD OF EDUCATION School District,NJ,13,12,PDFKit or Vision OCR,885,318,0,1.0,signature_attestation|health_immunization
+R197A27CAD,Paterson Public Schools,NJ,9,8,PDF text,387,96,0,1.0,signature_attestation|health_immunization
+R197A27CAD,Paterson Public Schools,NJ,9,9,PDF text,915,324,0,1.0,signature_attestation|health_immunization
+H7EC26AEDD,Penns Grove-Carneys Point Regional School District,NJ,25,17,PDF text,393,96,2,0.98,signature_attestation|health_immunization
+H7EC26AEDD,Penns Grove-Carneys Point Regional School District,NJ,25,18,PDF text,915,324,0,1.0,signature_attestation|health_immunization
+L6718DB88A,Phillipsburg School District,NJ,21,9,PDFKit or Vision OCR,161,54,0,1.0,
+L6718DB88A,Phillipsburg School District,NJ,21,17,PDFKit or Vision OCR,299,103,0,1.0,signature_attestation|health_immunization
+L6718DB88A,Phillipsburg School District,NJ,21,18,PDFKit or Vision OCR,926,281,0,1.0,signature_attestation|health_immunization
+L6718DB88A,Phillipsburg School District,NJ,21,19,PDFKit or Vision OCR,249,71,0,1.0,signature_attestation|health_immunization
+L6718DB88A,Phillipsburg School District,NJ,21,20,PDFKit or Vision OCR,465,108,3,0.973,signature_attestation|health_immunization
+L6718DB88A,Phillipsburg School District,NJ,21,21,PDFKit or Vision OCR,224,83,0,1.0,signature_attestation|health_immunization
+RB8FC2764F,Red Bank Borough Public Schools,NJ,23,7,PDF text,364,79,0,1.0,health_immunization
+RB8FC2764F,Red Bank Borough Public Schools,NJ,23,8,PDF text,281,70,0,1.0,health_immunization
+RB8FC2764F,Red Bank Borough Public Schools,NJ,23,15,PDF text,387,96,0,1.0,signature_attestation|health_immunization
+RB8FC2764F,Red Bank Borough Public Schools,NJ,23,21,PDF text,229,75,0,1.0,signature_attestation|records_ferpa|medicaid_billing|meal_free_reduced
+GC9156B274,Secaucus School District,NJ,26,20,PDFKit or Vision OCR,330,106,0,1.0,health_immunization
+GC9156B274,Secaucus School District,NJ,26,21,PDFKit or Vision OCR,165,28,3,0.903,signature_attestation|health_immunization
+HDA67DB372,Somerville Public School District,NJ,16,4,PDFKit or Vision OCR,256,88,0,1.0,health_immunization
+HDA67DB372,Somerville Public School District,NJ,16,10,PDFKit or Vision OCR,126,27,0,1.0,health_immunization
+HDA67DB372,Somerville Public School District,NJ,16,11,PDFKit or Vision OCR,122,33,0,1.0,signature_attestation|health_immunization
+K6F84F19D7,Teaneck Public Schools,NJ,16,14,PDF text,135,18,3,0.857,
+K6F84F19D7,Teaneck Public Schools,NJ,16,15,PDF text,147,32,0,1.0,signature_attestation|health_immunization
+K6F84F19D7,Teaneck Public Schools,NJ,16,16,PDF text,178,26,0,1.0,
+R518077745,Teaneck Public Schools,NJ,16,15,PDF text,135,18,3,0.857,
+R518077745,Teaneck Public Schools,NJ,16,16,PDF text,147,32,0,1.0,signature_attestation|health_immunization
+F7FD734B4B,Clovis Municipal Schools,NM,10,9,PDF text,462,126,0,1.0,signature_attestation|records_ferpa
+F7FD734B4B,Clovis Municipal Schools,NM,10,10,PDF text,306,84,0,1.0,signature_attestation
+R07DF3CB82,Española Public Schools,NM,19,3,PDF text,446,130,31,0.807,records_ferpa|health_immunization|media_directory
+H2E125532B,ALBION CENTRAL SCHOOL DISTRICT,NY,23,6,PDF text,389,79,2,0.975,
+H2E125532B,ALBION CENTRAL SCHOOL DISTRICT,NY,23,7,PDF text,229,88,0,1.0,language_hls
+H2E125532B,ALBION CENTRAL SCHOOL DISTRICT,NY,23,8,PDF text,339,100,0,1.0,signature_attestation
+H2E125532B,ALBION CENTRAL SCHOOL DISTRICT,NY,23,9,PDF text,318,154,0,1.0,
+H2E125532B,ALBION CENTRAL SCHOOL DISTRICT,NY,23,13,PDF text,315,102,0,1.0,signature_attestation|language_hls
+H2E125532B,ALBION CENTRAL SCHOOL DISTRICT,NY,23,14,PDF text,197,77,0,1.0,signature_attestation|health_immunization
+H2E125532B,ALBION CENTRAL SCHOOL DISTRICT,NY,23,21,PDF text,655,230,0,1.0,signature_attestation|health_immunization
+HD63274593,ALBION CENTRAL SCHOOL DISTRICT,NY,21,6,PDF text,389,79,2,0.975,
+HD63274593,ALBION CENTRAL SCHOOL DISTRICT,NY,21,7,PDF text,229,88,0,1.0,language_hls
+HD63274593,ALBION CENTRAL SCHOOL DISTRICT,NY,21,8,PDF text,339,100,0,1.0,signature_attestation
+HD63274593,ALBION CENTRAL SCHOOL DISTRICT,NY,21,9,PDF text,318,154,0,1.0,
+HD63274593,ALBION CENTRAL SCHOOL DISTRICT,NY,21,11,PDF text,315,102,0,1.0,signature_attestation|language_hls
+HD63274593,ALBION CENTRAL SCHOOL DISTRICT,NY,21,12,PDF text,197,77,0,1.0,signature_attestation|health_immunization
+HD63274593,ALBION CENTRAL SCHOOL DISTRICT,NY,21,19,PDF text,655,230,0,1.0,signature_attestation|health_immunization
+L49B64B0D7,Amityville Union Free School District,NY,16,8,PDFKit or Vision OCR,309,56,0,1.0,health_immunization|medicaid_billing
+L49B64B0D7,Amityville Union Free School District,NY,16,9,PDFKit or Vision OCR,270,61,0,1.0,signature_attestation|health_immunization
+L49B64B0D7,Amityville Union Free School District,NY,16,10,PDFKit or Vision OCR,374,103,1,0.99,signature_attestation|health_immunization
+R6E6634F68,Amityville Union Free School District,NY,21,7,PDFKit or Vision OCR,304,58,0,1.0,health_immunization|medicaid_billing
+R6E6634F68,Amityville Union Free School District,NY,21,8,PDFKit or Vision OCR,297,69,0,1.0,signature_attestation|health_immunization
+R6E6634F68,Amityville Union Free School District,NY,21,9,PDFKit or Vision OCR,534,174,1,0.994,signature_attestation|health_immunization
+R6E6634F68,Amityville Union Free School District,NY,21,11,PDFKit or Vision OCR,72,22,0,1.0,signature_attestation
+R6E6634F68,Amityville Union Free School District,NY,21,12,PDFKit or Vision OCR,146,45,0,1.0,
+R6E6634F68,Amityville Union Free School District,NY,21,13,PDFKit or Vision OCR,192,48,0,1.0,health_immunization
+R6E6634F68,Amityville Union Free School District,NY,21,18,PDFKit or Vision OCR,294,102,0,1.0,signature_attestation|records_ferpa|health_immunization
+D29B9DDCD4,Batavia City School District,NY,35,24,PDF text,268,47,11,0.81,signature_attestation|health_immunization
+D91D971BCC,Batavia City School District,NY,31,20,PDF text,268,47,11,0.81,signature_attestation|health_immunization
+D9FF129712,Batavia City School District,NY,29,20,PDF text,268,47,11,0.81,signature_attestation|health_immunization
+DCD95835B0,Batavia City School District,NY,26,20,PDF text,268,47,11,0.81,signature_attestation|health_immunization
+N3184C0211,Bay Shore Union Free School District,NY,11,10,PDF text,345,66,0,1.0,health_immunization|medicaid_billing
+N3184C0211,Bay Shore Union Free School District,NY,11,11,PDF text,321,70,0,1.0,signature_attestation|health_immunization
+D2FB569312,Bayport-Blue Point Union Free School District,NY,17,10,PDF text,314,66,0,1.0,health_immunization|medicaid_billing
+D2FB569312,Bayport-Blue Point Union Free School District,NY,17,11,PDF text,299,72,0,1.0,signature_attestation|health_immunization
+G08A848A08,Bayport-Blue Point Union Free School District,NY,34,20,PDF text,317,66,0,1.0,health_immunization|medicaid_billing
+G08A848A08,Bayport-Blue Point Union Free School District,NY,34,21,PDF text,265,64,0,1.0,signature_attestation|health_immunization
+H0B268F554,BUFFALO CITY SCHOOL DISTRICT,NY,12,3,PDF text,182,61,0,1.0,
+H0B268F554,BUFFALO CITY SCHOOL DISTRICT,NY,12,4,PDF text,166,58,0,1.0,signature_attestation
+H0B268F554,BUFFALO CITY SCHOOL DISTRICT,NY,12,5,PDF text,152,45,0,1.0,signature_attestation
+H0B268F554,BUFFALO CITY SCHOOL DISTRICT,NY,12,6,PDF text,232,70,0,1.0,
+H0DF7C0244,BUFFALO CITY SCHOOL DISTRICT,NY,8,6,PDF text,178,61,0,1.0,signature_attestation
+H0DF7C0244,BUFFALO CITY SCHOOL DISTRICT,NY,8,7,PDF text,166,50,0,1.0,signature_attestation
+H0DF7C0244,BUFFALO CITY SCHOOL DISTRICT,NY,8,8,PDF text,183,63,0,1.0,
+R11D97FB71,Carmel Central School District,NY,51,33,PDF text,317,54,7,0.885,health_immunization|medicaid_billing
+R11D97FB71,Carmel Central School District,NY,51,34,PDF text,277,60,7,0.896,signature_attestation|health_immunization
+R11D97FB71,Carmel Central School District,NY,51,44,PDF text,255,90,12,0.882,
+R11D97FB71,Carmel Central School District,NY,51,45,PDF text,90,26,7,0.788,signature_attestation
+FE306434BF,Center Moriches Union Free School District,NY,31,30,PDFKit or Vision OCR,308,62,0,1.0,health_immunization|medicaid_billing
+FE306434BF,Center Moriches Union Free School District,NY,31,31,PDFKit or Vision OCR,296,70,0,1.0,signature_attestation|health_immunization
+LE35834B42,Center Moriches Union Free School District,NY,34,6,PDFKit or Vision OCR,156,63,0,1.0,signature_attestation|records_ferpa
+LE35834B42,Center Moriches Union Free School District,NY,34,33,PDFKit or Vision OCR,304,62,0,1.0,health_immunization|medicaid_billing
+LE35834B42,Center Moriches Union Free School District,NY,34,34,PDFKit or Vision OCR,299,70,0,1.0,signature_attestation|health_immunization
+R4F1644D0C,Center Moriches Union Free School District,NY,37,6,PDFKit or Vision OCR,151,59,0,1.0,signature_attestation|records_ferpa
+R4F1644D0C,Center Moriches Union Free School District,NY,37,36,PDFKit or Vision OCR,302,62,0,1.0,health_immunization|medicaid_billing
+R4F1644D0C,Center Moriches Union Free School District,NY,37,37,PDFKit or Vision OCR,299,70,0,1.0,signature_attestation|health_immunization
+R855A239F6,Center Moriches Union Free School District,NY,37,6,PDFKit or Vision OCR,156,63,0,1.0,signature_attestation|records_ferpa
+R855A239F6,Center Moriches Union Free School District,NY,37,36,PDFKit or Vision OCR,306,62,0,1.0,health_immunization|medicaid_billing
+R855A239F6,Center Moriches Union Free School District,NY,37,37,PDFKit or Vision OCR,296,70,0,1.0,signature_attestation|health_immunization
+RA33D865C0,Center Moriches Union Free School District,NY,35,6,PDFKit or Vision OCR,151,59,0,1.0,signature_attestation|records_ferpa
+RA33D865C0,Center Moriches Union Free School District,NY,35,34,PDFKit or Vision OCR,309,62,0,1.0,health_immunization|medicaid_billing
+RA33D865C0,Center Moriches Union Free School District,NY,35,35,PDFKit or Vision OCR,295,70,0,1.0,signature_attestation|health_immunization
+N6E52FD1CB,City School District of New Rochelle,NY,18,16,PDF text,290,48,0,1.0,health_immunization
+N6E52FD1CB,City School District of New Rochelle,NY,18,17,PDF text,262,54,0,1.0,signature_attestation|health_immunization
+H02A81B44E,CLYDE-SAVANNAH CENTRAL SCHOOL DISTRICT,NY,11,9,PDF text,265,108,0,1.0,
+H5CF5BC8FE,Comsewogue School District,NY,13,6,PDF text,280,108,0,1.0,language_hls
+H5CF5BC8FE,Comsewogue School District,NY,13,7,PDF text,268,73,0,1.0,
+H5CF5BC8FE,Comsewogue School District,NY,13,12,PDF text,305,62,0,1.0,health_immunization|medicaid_billing
+H5CF5BC8FE,Comsewogue School District,NY,13,13,PDF text,297,70,0,1.0,signature_attestation|health_immunization
+RCC08CE210,Comsewogue School District,NY,17,12,PDF text,305,62,0,1.0,health_immunization|medicaid_billing
+RCC08CE210,Comsewogue School District,NY,17,13,PDF text,297,70,0,1.0,signature_attestation|health_immunization
+RCC08CE210,Comsewogue School District,NY,17,16,PDF text,513,175,0,1.0,signature_attestation|health_immunization
+RDE4033313,Comsewogue School District,NY,16,11,PDF text,305,62,0,1.0,health_immunization|medicaid_billing
+RDE4033313,Comsewogue School District,NY,16,12,PDF text,297,70,0,1.0,signature_attestation|health_immunization
+RDE4033313,Comsewogue School District,NY,16,15,PDF text,513,175,0,1.0,signature_attestation|health_immunization
+RDEB37455D,Comsewogue School District,NY,20,16,PDF text,305,62,0,1.0,health_immunization|medicaid_billing
+RDEB37455D,Comsewogue School District,NY,20,17,PDF text,297,70,0,1.0,signature_attestation|health_immunization
+RDEB37455D,Comsewogue School District,NY,20,20,PDF text,513,175,0,1.0,signature_attestation|health_immunization
+GB573635F2,Connetquot Central School District,NY,12,8,PDFKit or Vision OCR,307,62,0,1.0,health_immunization|medicaid_billing
+GB573635F2,Connetquot Central School District,NY,12,9,PDFKit or Vision OCR,297,70,0,1.0,signature_attestation|health_immunization
+G029041508,Dover Union Free School District,NY,16,9,PDF text,290,48,0,1.0,health_immunization
+G029041508,Dover Union Free School District,NY,16,10,PDF text,262,54,0,1.0,signature_attestation|health_immunization
+G029041508,Dover Union Free School District,NY,16,11,PDF text,388,118,0,1.0,signature_attestation|health_immunization
+GC26BC6E03,Dover Union Free School District,NY,16,9,PDF text,290,48,0,1.0,health_immunization
+GC26BC6E03,Dover Union Free School District,NY,16,10,PDF text,262,54,0,1.0,signature_attestation|health_immunization
+GC26BC6E03,Dover Union Free School District,NY,16,11,PDF text,388,118,0,1.0,signature_attestation|health_immunization
+DFFE3C2B9C,East Hampton Union Free School District,NY,16,13,PDF text,487,166,0,1.0,signature_attestation|housing_mckinney
+DFFE3C2B9C,East Hampton Union Free School District,NY,16,14,PDF text,210,64,0,1.0,signature_attestation
+DFFE3C2B9C,East Hampton Union Free School District,NY,16,15,PDF text,305,62,0,1.0,health_immunization|medicaid_billing
+DFFE3C2B9C,East Hampton Union Free School District,NY,16,16,PDF text,294,70,0,1.0,signature_attestation|health_immunization
+NEC4C28995,East Ramapo Central School District,NY,22,18,PDFKit or Vision OCR,305,62,0,1.0,health_immunization|medicaid_billing
+NEC4C28995,East Ramapo Central School District,NY,22,19,PDFKit or Vision OCR,296,70,0,1.0,signature_attestation|health_immunization
+NEC4C28995,East Ramapo Central School District,NY,22,21,PDFKit or Vision OCR,201,44,0,1.0,health_immunization
+G4CF212485,East Rockaway Union Free School District,NY,32,26,PDF text,317,66,0,1.0,health_immunization|medicaid_billing
+G4CF212485,East Rockaway Union Free School District,NY,32,27,PDF text,265,64,0,1.0,signature_attestation|health_immunization
+G4CF212485,East Rockaway Union Free School District,NY,32,28,PDF text,229,58,0,1.0,signature_attestation|health_immunization
+GF8D3D4D94,East Rockaway Union Free School District,NY,30,27,PDF text,317,66,0,1.0,health_immunization|medicaid_billing
+GF8D3D4D94,East Rockaway Union Free School District,NY,30,28,PDF text,265,64,0,1.0,signature_attestation|health_immunization
+GF8D3D4D94,East Rockaway Union Free School District,NY,30,29,PDF text,229,58,0,1.0,signature_attestation|health_immunization
+L7F89C26D5,East Rockaway Union Free School District,NY,31,27,PDF text,305,62,0,1.0,health_immunization|medicaid_billing
+L7F89C26D5,East Rockaway Union Free School District,NY,31,28,PDF text,297,70,0,1.0,signature_attestation|health_immunization
+L7F89C26D5,East Rockaway Union Free School District,NY,31,29,PDF text,229,58,0,1.0,signature_attestation|health_immunization
+L7F89C26D5,East Rockaway Union Free School District,NY,31,31,PDFKit or Vision OCR,88,15,0,1.0,
+R91461C01F,East Rockaway Union Free School District,NY,30,27,PDF text,305,62,0,1.0,health_immunization|medicaid_billing
+R91461C01F,East Rockaway Union Free School District,NY,30,28,PDF text,297,70,0,1.0,signature_attestation|health_immunization
+R91461C01F,East Rockaway Union Free School District,NY,30,29,PDF text,229,58,0,1.0,signature_attestation|health_immunization
+RB8753CCC1,Elwood Union Free School District,NY,18,9,PDFKit or Vision OCR,296,63,0,1.0,signature_attestation|health_immunization
+RB8753CCC1,Elwood Union Free School District,NY,18,10,PDFKit or Vision OCR,317,66,0,1.0,health_immunization|medicaid_billing
+RB8753CCC1,Elwood Union Free School District,NY,18,11,PDFKit or Vision OCR,296,72,0,1.0,signature_attestation|health_immunization
+H89197BCDB,Gananda Central School District,NY,20,14,PDF text,289,48,0,1.0,health_immunization
+H89197BCDB,Gananda Central School District,NY,20,15,PDF text,258,54,0,1.0,signature_attestation|health_immunization
+R085335C5B,Gananda Central School District,NY,35,9,PDFKit or Vision OCR,308,62,0,1.0,health_immunization|medicaid_billing
+R085335C5B,Gananda Central School District,NY,35,10,PDFKit or Vision OCR,293,70,0,1.0,signature_attestation|health_immunization
+L86CD417BC,Hampton Bays Union Free School District,NY,27,20,PDF text,314,66,0,1.0,health_immunization|medicaid_billing
+L86CD417BC,Hampton Bays Union Free School District,NY,27,21,PDF text,299,72,0,1.0,signature_attestation|health_immunization
+RE79C29068,Highland Falls-Fort Montgomery Central School District,NY,20,5,PDF text,255,110,0,1.0,signature_attestation|records_ferpa
+RE79C29068,Highland Falls-Fort Montgomery Central School District,NY,20,16,PDF text,314,66,0,1.0,health_immunization|medicaid_billing
+RE79C29068,Highland Falls-Fort Montgomery Central School District,NY,20,17,PDF text,299,72,0,1.0,signature_attestation|health_immunization
+R36B47BEA7,Huntington Union Free School District,NY,17,3,PDFKit or Vision OCR,175,56,0,1.0,signature_attestation|housing_mckinney
+R36B47BEA7,Huntington Union Free School District,NY,17,8,PDF text,98,32,0,1.0,
+R36B47BEA7,Huntington Union Free School District,NY,17,14,PDFKit or Vision OCR,310,62,0,1.0,health_immunization|medicaid_billing
+R36B47BEA7,Huntington Union Free School District,NY,17,15,PDFKit or Vision OCR,296,70,0,1.0,signature_attestation|health_immunization
+R36B47BEA7,Huntington Union Free School District,NY,17,16,PDFKit or Vision OCR,650,221,0,1.0,signature_attestation|health_immunization
+HFB69DF7CC,Island Park Union Free School District,NY,30,11,PDFKit or Vision OCR,321,66,0,1.0,health_immunization|medicaid_billing
+HFB69DF7CC,Island Park Union Free School District,NY,30,12,PDFKit or Vision OCR,266,64,0,1.0,signature_attestation|health_immunization
+HFB69DF7CC,Island Park Union Free School District,NY,30,15,PDF text,68,20,3,0.87,signature_attestation
+R37877BBFF,Island Park Union Free School District,NY,34,13,PDFKit or Vision OCR,318,66,0,1.0,health_immunization|medicaid_billing
+R37877BBFF,Island Park Union Free School District,NY,34,14,PDFKit or Vision OCR,267,64,0,1.0,signature_attestation|health_immunization
+R37877BBFF,Island Park Union Free School District,NY,34,17,PDF text,68,20,3,0.87,signature_attestation
+N57334DDC9,Jordan-Elbridge Central School District,NY,5,2,PDF text,256,91,2,0.978,health_immunization
+N57334DDC9,Jordan-Elbridge Central School District,NY,5,3,PDF text,229,77,0,1.0,signature_attestation
+N57334DDC9,Jordan-Elbridge Central School District,NY,5,4,PDF text,125,43,0,1.0,signature_attestation|records_ferpa|health_immunization
+N57334DDC9,Jordan-Elbridge Central School District,NY,5,5,PDFKit or Vision OCR,146,62,0,1.0,signature_attestation
+F579868DE7,Lakeland Central School District,NY,33,15,PDF text,134,31,0,1.0,
+F579868DE7,Lakeland Central School District,NY,33,16,PDF text,331,96,0,1.0,signature_attestation
+F579868DE7,Lakeland Central School District,NY,33,17,PDF text,120,39,0,1.0,
+F579868DE7,Lakeland Central School District,NY,33,18,PDF text,146,54,0,1.0,signature_attestation
+F579868DE7,Lakeland Central School District,NY,33,22,PDF text,305,62,0,1.0,health_immunization|medicaid_billing
+F579868DE7,Lakeland Central School District,NY,33,23,PDF text,297,70,0,1.0,signature_attestation|health_immunization
+F579868DE7,Lakeland Central School District,NY,33,27,PDF text,667,230,0,1.0,signature_attestation|health_immunization
+FA47C44F28,Lakeland Central School District,NY,38,15,PDF text,134,31,0,1.0,
+FA47C44F28,Lakeland Central School District,NY,38,16,PDF text,331,96,0,1.0,signature_attestation
+FA47C44F28,Lakeland Central School District,NY,38,17,PDF text,120,39,0,1.0,
+FA47C44F28,Lakeland Central School District,NY,38,18,PDF text,146,54,0,1.0,signature_attestation
+FA47C44F28,Lakeland Central School District,NY,38,22,PDF text,305,62,0,1.0,health_immunization|medicaid_billing
+FA47C44F28,Lakeland Central School District,NY,38,23,PDF text,297,70,0,1.0,signature_attestation|health_immunization
+FA47C44F28,Lakeland Central School District,NY,38,27,PDF text,667,230,0,1.0,signature_attestation|health_immunization
+L790D753C5,Le Roy Central School District,NY,16,5,PDF text,105,29,0,1.0,signature_attestation|records_ferpa
+L31F32F725,Lindenhurst Union Free School District,NY,44,19,PDF text,317,66,0,1.0,health_immunization|medicaid_billing
+L31F32F725,Lindenhurst Union Free School District,NY,44,20,PDF text,265,64,0,1.0,signature_attestation|health_immunization
+L31F32F725,Lindenhurst Union Free School District,NY,44,21,PDF text,674,233,0,1.0,signature_attestation|health_immunization
+RDB6B93886,Lindenhurst Union Free School District,NY,16,2,PDF text,626,257,0,1.0,housing_mckinney
+RDB6B93886,Lindenhurst Union Free School District,NY,16,3,PDF text,644,229,0,1.0,records_ferpa|housing_mckinney|medicaid_billing
+RDB6B93886,Lindenhurst Union Free School District,NY,16,6,PDF text,310,49,0,1.0,health_immunization
+RDB6B93886,Lindenhurst Union Free School District,NY,16,7,PDF text,261,54,0,1.0,signature_attestation|health_immunization
+D8D375E6A4,Locust Valley Central School District,NY,20,16,PDF text,353,59,0,1.0,health_immunization|medicaid_billing
+D8D375E6A4,Locust Valley Central School District,NY,20,17,PDF text,318,65,0,1.0,signature_attestation|health_immunization
+H61B611936,Locust Valley Central School District,NY,17,16,PDF text,357,39,1,0.975,health_immunization
+H61B611936,Locust Valley Central School District,NY,17,17,PDF text,282,49,0,1.0,signature_attestation|health_immunization
+H66E3F6213,Locust Valley Central School District,NY,30,23,PDFKit or Vision OCR,271,53,0,1.0,health_immunization|medicaid_billing
+H66E3F6213,Locust Valley Central School District,NY,30,24,PDFKit or Vision OCR,294,70,0,1.0,signature_attestation|health_immunization
+J01B6935BD,Locust Valley Central School District,NY,19,15,PDFKit or Vision OCR,313,62,0,1.0,health_immunization|medicaid_billing
+J01B6935BD,Locust Valley Central School District,NY,19,16,PDFKit or Vision OCR,296,70,0,1.0,signature_attestation|health_immunization
+J06C7082C2,Locust Valley Central School District,NY,19,15,PDF text,350,58,0,1.0,health_immunization|medicaid_billing
+J06C7082C2,Locust Valley Central School District,NY,19,16,PDF text,321,65,0,1.0,signature_attestation
+JA92E2A314,Locust Valley Central School District,NY,18,15,PDF text,366,43,0,1.0,health_immunization
+JA92E2A314,Locust Valley Central School District,NY,18,16,PDF text,280,47,1,0.979,signature_attestation|health_immunization
+D2E00C87DD,Marlboro Central School District,NY,19,14,PDF text,305,55,0,1.0,health_immunization|medicaid_billing
+D2E00C87DD,Marlboro Central School District,NY,19,15,PDF text,267,61,0,1.0,signature_attestation|health_immunization
+D2E00C87DD,Marlboro Central School District,NY,19,16,PDF text,669,232,0,1.0,signature_attestation|health_immunization
+D735F2BB9B,Marlboro Central School District,NY,20,15,PDF text,305,55,0,1.0,health_immunization|medicaid_billing
+D735F2BB9B,Marlboro Central School District,NY,20,16,PDF text,267,61,0,1.0,signature_attestation|health_immunization
+D735F2BB9B,Marlboro Central School District,NY,20,17,PDF text,669,232,0,1.0,signature_attestation|health_immunization
+R9EF503653,Mattituck-Cutchogue Union Free School District,NY,26,25,PDFKit or Vision OCR,306,62,0,1.0,health_immunization|medicaid_billing
+R9EF503653,Mattituck-Cutchogue Union Free School District,NY,26,26,PDFKit or Vision OCR,294,70,0,1.0,signature_attestation|health_immunization
+R8A761446C,Middle Country Central School District,NY,12,4,PDFKit or Vision OCR,401,146,0,1.0,housing_mckinney|health_immunization|meal_free_reduced
+R8A761446C,Middle Country Central School District,NY,12,5,PDFKit or Vision OCR,340,100,0,1.0,housing_mckinney
+R8A761446C,Middle Country Central School District,NY,12,6,PDFKit or Vision OCR,169,50,0,1.0,signature_attestation|housing_mckinney
+R8A761446C,Middle Country Central School District,NY,12,7,PDFKit or Vision OCR,312,58,0,1.0,signature_attestation
+RF2938FBE1,North Bellmore Union Free School District,NY,21,12,PDF text,305,62,0,1.0,health_immunization|medicaid_billing
+RF2938FBE1,North Bellmore Union Free School District,NY,21,13,PDF text,297,70,0,1.0,signature_attestation|health_immunization
+K0A2F717D2,North Rockland Central School District,NY,18,13,PDFKit or Vision OCR,293,44,0,1.0,health_immunization
+K0A2F717D2,North Rockland Central School District,NY,18,14,PDFKit or Vision OCR,259,55,1,0.982,signature_attestation|health_immunization
+K11F359575,Ossining Union Free School District,NY,19,10,PDF text,323,83,0,1.0,health_immunization
+K11F359575,Ossining Union Free School District,NY,19,11,PDF text,1396,361,0,1.0,health_immunization
+K11F359575,Ossining Union Free School District,NY,19,15,PDF text,317,66,0,1.0,health_immunization|medicaid_billing
+K11F359575,Ossining Union Free School District,NY,19,16,PDF text,265,64,0,1.0,signature_attestation|health_immunization
+K11F359575,Ossining Union Free School District,NY,19,17,PDF text,411,133,0,1.0,signature_attestation|health_immunization
+KE21B2A1B7,Ossining Union Free School District,NY,20,18,PDF text,317,66,0,1.0,health_immunization|medicaid_billing
+KE21B2A1B7,Ossining Union Free School District,NY,20,19,PDF text,265,64,0,1.0,signature_attestation|health_immunization
+NB349B17A1,Ossining Union Free School District,NY,26,22,PDF text,317,66,0,1.0,health_immunization|medicaid_billing
+NB349B17A1,Ossining Union Free School District,NY,26,23,PDF text,265,64,0,1.0,signature_attestation|health_immunization
+NB349B17A1,Ossining Union Free School District,NY,26,24,PDF text,411,133,0,1.0,signature_attestation|health_immunization
+FBD216C69A,Oyster Bay-East Norwich Central School District,NY,14,11,PDF text,313,66,0,1.0,health_immunization|medicaid_billing
+FBD216C69A,Oyster Bay-East Norwich Central School District,NY,14,12,PDF text,297,72,0,1.0,signature_attestation|health_immunization
+FBD216C69A,Oyster Bay-East Norwich Central School District,NY,14,13,PDF text,679,234,0,1.0,signature_attestation|health_immunization
+H3BAAEFBD1,Oyster Bay-East Norwich Central School District,NY,15,10,PDF text,141,55,0,1.0,signature_attestation|records_ferpa
+H3BAAEFBD1,Oyster Bay-East Norwich Central School District,NY,15,11,PDF text,314,66,0,1.0,health_immunization|medicaid_billing
+H3BAAEFBD1,Oyster Bay-East Norwich Central School District,NY,15,12,PDF text,299,72,0,1.0,signature_attestation|health_immunization
+H3BAAEFBD1,Oyster Bay-East Norwich Central School District,NY,15,13,PDF text,679,234,0,1.0,signature_attestation|health_immunization
+H79495F80B,Oyster Bay-East Norwich Central School District,NY,11,9,PDF text,314,66,0,1.0,health_immunization|medicaid_billing
+H79495F80B,Oyster Bay-East Norwich Central School District,NY,11,10,PDF text,299,72,0,1.0,signature_attestation|health_immunization
+L765B559CA,Oyster Bay-East Norwich Central School District,NY,15,10,PDF text,141,55,0,1.0,signature_attestation|records_ferpa
+L765B559CA,Oyster Bay-East Norwich Central School District,NY,15,11,PDF text,314,66,0,1.0,health_immunization|medicaid_billing
+L765B559CA,Oyster Bay-East Norwich Central School District,NY,15,12,PDF text,299,72,0,1.0,signature_attestation|health_immunization
+L765B559CA,Oyster Bay-East Norwich Central School District,NY,15,13,PDF text,679,234,0,1.0,signature_attestation|health_immunization
+R13DE59D90,Pawling Central School District,NY,24,13,PDFKit or Vision OCR,322,66,0,1.0,health_immunization|medicaid_billing
+R13DE59D90,Pawling Central School District,NY,24,14,PDFKit or Vision OCR,298,72,0,1.0,signature_attestation|health_immunization
+R13DE59D90,Pawling Central School District,NY,24,15,PDFKit or Vision OCR,334,84,0,1.0,health_immunization
+R13DE59D90,Pawling Central School District,NY,24,16,PDFKit or Vision OCR,1395,358,0,1.0,health_immunization
+R13DE59D90,Pawling Central School District,NY,24,17,PDFKit or Vision OCR,395,132,1,0.992,signature_attestation|health_immunization
+R13DE59D90,Pawling Central School District,NY,24,19,PDFKit or Vision OCR,175,51,0,1.0,signature_attestation
+R13DE59D90,Pawling Central School District,NY,24,20,PDFKit or Vision OCR,352,149,0,1.0,signature_attestation
+R13DE59D90,Pawling Central School District,NY,24,23,PDFKit or Vision OCR,751,249,0,1.0,
+R13DE59D90,Pawling Central School District,NY,24,24,PDFKit or Vision OCR,228,90,0,1.0,
+R51A39C253,Pawling Central School District,NY,24,13,PDF text,376,51,1,0.981,health_immunization
+R51A39C253,Pawling Central School District,NY,24,14,PDF text,319,66,0,1.0,signature_attestation|health_immunization
+R51A39C253,Pawling Central School District,NY,24,17,PDF text,674,194,1,0.995,health_immunization
+R51A39C253,Pawling Central School District,NY,24,19,PDF text,196,47,0,1.0,signature_attestation
+R51A39C253,Pawling Central School District,NY,24,20,PDF text,389,116,0,1.0,signature_attestation
+R51A39C253,Pawling Central School District,NY,24,23,PDF text,761,244,0,1.0,
+R51A39C253,Pawling Central School District,NY,24,24,PDF text,231,90,0,1.0,
+F05B0657F8,Peekskill City School District,NY,20,20,PDF text,307,132,7,0.95,signature_attestation|records_ferpa
+R577D1EB39,Peekskill City School District,NY,19,19,PDF text,308,132,9,0.936,signature_attestation|records_ferpa
+R4F741BE40,Phelps-Clifton Springs Central School District,NY,20,11,PDF text,305,55,0,1.0,health_immunization|medicaid_billing
+R4F741BE40,Phelps-Clifton Springs Central School District,NY,20,12,PDF text,267,61,0,1.0,signature_attestation|health_immunization
+R3972C2D8F,Pine Plains Central School District,NY,17,9,PDF text,239,70,0,1.0,
+FBEBEEB882,Port Jervis City School District,NY,16,14,PDF text,194,39,2,0.951,health_immunization
+FBEBEEB882,Port Jervis City School District,NY,16,15,PDF text,304,109,0,1.0,signature_attestation|health_immunization
+FBEBEEB882,Port Jervis City School District,NY,16,16,PDF text,172,60,0,1.0,signature_attestation|health_immunization
+RAA264DEEF,Putnam Valley Central School District,NY,19,15,PDF text,318,66,0,1.0,health_immunization|medicaid_billing
+RAA264DEEF,Putnam Valley Central School District,NY,19,16,PDF text,265,64,0,1.0,signature_attestation|health_immunization
+KD25D38548,Rye Neck Union Free School District,NY,18,16,PDF text,314,66,0,1.0,health_immunization|medicaid_billing
+KD25D38548,Rye Neck Union Free School District,NY,18,17,PDF text,299,72,0,1.0,signature_attestation|health_immunization
+KD25D38548,Rye Neck Union Free School District,NY,18,18,PDF text,53,15,0,1.0,signature_attestation|health_immunization
+R02AAE231F,Rye Neck Union Free School District,NY,21,18,PDF text,314,66,0,1.0,health_immunization|medicaid_billing
+R02AAE231F,Rye Neck Union Free School District,NY,21,19,PDF text,299,72,0,1.0,signature_attestation|health_immunization
+R02AAE231F,Rye Neck Union Free School District,NY,21,20,PDF text,53,15,0,1.0,signature_attestation|health_immunization
+R26B14676B,Saugerties Central School District,NY,23,11,PDF text,260,107,0,1.0,signature_attestation
+R4FBFB5F20,Shelter Island Union Free School District,NY,8,8,PDF text,271,103,0,1.0,signature_attestation|housing_mckinney
+DD55EE9E31,Sodus Central School District,NY,28,27,PDF text,305,62,0,1.0,health_immunization|medicaid_billing
+DD55EE9E31,Sodus Central School District,NY,28,28,PDF text,297,70,0,1.0,signature_attestation|health_immunization
+H4969DB191,Sodus Central School District,NY,28,27,PDF text,305,62,0,1.0,health_immunization|medicaid_billing
+H4969DB191,Sodus Central School District,NY,28,28,PDF text,297,70,0,1.0,signature_attestation|health_immunization
+H8F6009DFD,Sodus Central School District,NY,28,27,PDF text,305,62,0,1.0,health_immunization|medicaid_billing
+H8F6009DFD,Sodus Central School District,NY,28,28,PDF text,297,70,0,1.0,signature_attestation|health_immunization
+J19F998022,Sodus Central School District,NY,28,27,PDF text,305,62,0,1.0,health_immunization|medicaid_billing
+J19F998022,Sodus Central School District,NY,28,28,PDF text,297,70,0,1.0,signature_attestation|health_immunization
+J7A81144CD,Sodus Central School District,NY,28,27,PDF text,305,62,0,1.0,health_immunization|medicaid_billing
+J7A81144CD,Sodus Central School District,NY,28,28,PDF text,297,70,0,1.0,signature_attestation|health_immunization
+R96CE6C92F,Somers Central School District,NY,21,21,PDFKit or Vision OCR,80,35,0,1.0,
+N1A74BCFBD,Troy City School District,NY,38,33,PDF text,658,230,2,0.991,signature_attestation|health_immunization
+NBA9F4B6E6,Troy City School District,NY,28,11,PDF text,63,13,0,1.0,
+NBA9F4B6E6,Troy City School District,NY,28,22,PDF text,657,228,2,0.991,signature_attestation|health_immunization
+R50B3A9EA2,Valley Stream Union Free School District 30,NY,26,22,PDFKit or Vision OCR,319,66,0,1.0,health_immunization|medicaid_billing
+R50B3A9EA2,Valley Stream Union Free School District 30,NY,26,23,PDFKit or Vision OCR,296,71,0,1.0,signature_attestation|health_immunization
+D10173AFCC,West Babylon Union Free School District,NY,23,18,PDF text,290,48,0,1.0,health_immunization
+D10173AFCC,West Babylon Union Free School District,NY,23,19,PDF text,261,54,0,1.0,signature_attestation|health_immunization
+D10173AFCC,West Babylon Union Free School District,NY,23,20,PDF text,155,16,0,1.0,
+D10173AFCC,West Babylon Union Free School District,NY,23,22,PDFKit or Vision OCR,168,53,0,1.0,signature_attestation|medicaid_billing
+D616388BA4,West Babylon Union Free School District,NY,31,25,PDF text,314,66,0,1.0,health_immunization|medicaid_billing
+D616388BA4,West Babylon Union Free School District,NY,31,26,PDF text,299,72,0,1.0,signature_attestation|health_immunization
+R571BB5D24,Cincinnati Public Schools,OH,9,2,PDF text,283,128,0,1.0,signature_attestation|language_hls
+RCFFB9D130,Reynoldsburg City School District,OH,37,37,PDF text,169,45,0,1.0,signature_attestation|housing_mckinney
+G99D1B058E,Tulsa Public Schools,OK,19,3,PDF text,92,15,1,0.938,
+GC773FD04B,Tulsa Public Schools,OK,16,2,PDF text,95,14,1,0.933,
+R30262147D,Coos Bay SD 9,OR,17,7,PDF text,264,89,18,0.832,signature_attestation|records_ferpa|health_immunization
+LBA7C54042,Warrenton-Hammond SD 30,OR,15,9,PDF text,311,123,0,1.0,signature_attestation|health_immunization
+KEF6DFBA16,Chester Upland School District,PA,7,6,PDF text,136,24,0,1.0,signature_attestation
+KEF6DFBA16,Chester Upland School District,PA,7,7,PDF text,269,66,0,1.0,
+N49DD4FD19,Conestoga Valley School District,PA,8,6,PDF text,87,9,0,1.0,
+N49DD4FD19,Conestoga Valley School District,PA,8,7,PDF text,281,70,3,0.959,signature_attestation
+N49DD4FD19,Conestoga Valley School District,PA,8,8,PDF text,77,9,0,1.0,
+R33FA166AB,Cornell School District,PA,15,9,PDFKit or Vision OCR,915,218,0,1.0,signature_attestation|health_immunization
+R33FA166AB,Cornell School District,PA,15,10,PDFKit or Vision OCR,149,34,0,1.0,signature_attestation|health_immunization
+R33FA166AB,Cornell School District,PA,15,11,PDFKit or Vision OCR,167,33,0,1.0,health_immunization
+R33FA166AB,Cornell School District,PA,15,13,PDFKit or Vision OCR,86,30,0,1.0,signature_attestation
+R33FA166AB,Cornell School District,PA,15,14,PDFKit or Vision OCR,98,38,0,1.0,signature_attestation
+R33FA166AB,Cornell School District,PA,15,15,PDFKit or Vision OCR,106,24,0,1.0,signature_attestation|health_immunization
+RDB271C216,Governor Mifflin School District,PA,11,9,PDF text,78,9,0,1.0,
+RDB271C216,Governor Mifflin School District,PA,11,10,PDF text,264,72,3,0.96,signature_attestation
+RFE3A52D47,Lampeter-Strasburg School District,PA,8,7,PDF text,117,24,0,1.0,signature_attestation
+RFE3A52D47,Lampeter-Strasburg School District,PA,8,8,PDF text,81,12,0,1.0,
+G657F88B92,Northeast Bradford School District,PA,17,14,PDF text,912,217,0,1.0,signature_attestation|health_immunization
+G657F88B92,Northeast Bradford School District,PA,17,15,PDF text,139,33,0,1.0,signature_attestation|health_immunization
+G657F88B92,Northeast Bradford School District,PA,17,16,PDFKit or Vision OCR,166,32,0,1.0,health_immunization
+G657F88B92,Northeast Bradford School District,PA,17,17,PDF text,111,24,0,1.0,signature_attestation|health_immunization
+DE8E3EBF3E,Pine Grove Area School District,PA,9,7,PDFKit or Vision OCR,143,28,0,1.0,signature_attestation
+DE8E3EBF3E,Pine Grove Area School District,PA,9,8,PDFKit or Vision OCR,282,66,0,1.0,
+D3C34957CA,Wilson School District,PA,19,7,PDFKit or Vision OCR,77,9,0,1.0,
+D3C34957CA,Wilson School District,PA,19,8,PDFKit or Vision OCR,268,73,0,1.0,signature_attestation
+D3C34957CA,Wilson School District,PA,19,9,PDFKit or Vision OCR,60,8,0,1.0,
+D3C34957CA,Wilson School District,PA,19,18,PDFKit or Vision OCR,326,119,0,1.0,signature_attestation|health_immunization
+D3C34957CA,Wilson School District,PA,19,19,PDFKit or Vision OCR,101,24,0,1.0,signature_attestation|health_immunization
+RB58CF20ED,Westerly Public Schools,RI,16,5,PDFKit or Vision OCR,277,110,1,0.991,language_hls
+RB58CF20ED,Westerly Public Schools,RI,16,6,PDFKit or Vision OCR,386,120,0,1.0,signature_attestation|language_hls
+RB58CF20ED,Westerly Public Schools,RI,16,12,PDF text,226,109,0,1.0,signature_attestation|health_immunization
+N7E3ABFFAA,Woonsocket Education Department,RI,11,10,PDFKit or Vision OCR,204,50,2,0.962,signature_attestation|records_ferpa
+KD5021B2F7,Chester County School District,SC,4,1,PDFKit or Vision OCR,351,108,0,1.0,housing_mckinney|medicaid_billing
+KD5021B2F7,Chester County School District,SC,4,2,PDFKit or Vision OCR,312,117,0,1.0,signature_attestation|housing_mckinney|health_immunization
+RE5660240A,Sumter School District,SC,6,4,PDF text,195,46,11,0.807,records_ferpa|health_immunization|medicaid_billing
+N3CA320B1F,Fayetteville City Schools,TN,8,1,PDFKit or Vision OCR,142,33,0,1.0,
+RA328EB9B7,Knox County Schools,TN,12,5,PDF text,48,15,0,1.0,
+RA328EB9B7,Knox County Schools,TN,12,6,PDFKit or Vision OCR,231,68,0,1.0,signature_attestation
+RA82537EC8,Sevier County Schools,TN,6,4,PDF text,81,25,0,1.0,signature_attestation|health_immunization
+F2C36F6D4D,COLLINSVILLE ISD,TX,11,6,PDFKit or Vision OCR,87,29,0,1.0,signature_attestation
+F2C36F6D4D,COLLINSVILLE ISD,TX,11,7,PDFKit or Vision OCR,445,192,0,1.0,signature_attestation|records_ferpa|media_directory
+J2D2F01D19,Columbia-Brazoria Independent School District,TX,9,2,PDFKit or Vision OCR,458,116,0,1.0,signature_attestation|records_ferpa|housing_mckinney|health_immunization|language_hls|meal_free_reduced
+RDC06F246B,Shelbyville ISD,TX,16,6,PDFKit or Vision OCR,215,81,0,1.0,signature_attestation|housing_mckinney
+RDC06F246B,Shelbyville ISD,TX,16,12,PDFKit or Vision OCR,294,141,0,1.0,signature_attestation|records_ferpa|media_directory
+RDC06F246B,Shelbyville ISD,TX,16,16,PDFKit or Vision OCR,69,16,0,1.0,health_immunization
+NC31D2E06F,Snyder Independent School District,TX,6,5,PDF text,155,70,0,1.0,records_ferpa
+NC31D2E06F,Snyder Independent School District,TX,6,6,PDF text,32,14,0,1.0,records_ferpa|language_hls
+DF8CAB1AEA,South Texas Independent School District,TX,18,15,PDF text,257,121,0,1.0,signature_attestation
+K8918C1B2C,Taft Independent School District,TX,2,2,PDF text,282,69,0,1.0,signature_attestation|housing_mckinney|health_immunization|language_hls|meal_free_reduced
+N66BC08592,Davis School District,UT,7,1,PDF text,129,41,2,0.953,signature_attestation|housing_mckinney|health_immunization
+N66BC08592,Davis School District,UT,7,2,PDF text,326,121,0,1.0,signature_attestation|housing_mckinney
+F6C30A3865,Amelia County Public Schools,VA,8,5,PDFKit or Vision OCR,436,134,0,1.0,signature_attestation|health_immunization|medicaid_billing|language_hls
+F6C30A3865,Amelia County Public Schools,VA,8,6,PDFKit or Vision OCR,317,90,0,1.0,signature_attestation|health_immunization
+F6C30A3865,Amelia County Public Schools,VA,8,7,PDFKit or Vision OCR,412,135,0,1.0,signature_attestation|health_immunization
+F6C30A3865,Amelia County Public Schools,VA,8,8,PDFKit or Vision OCR,455,91,0,1.0,signature_attestation|health_immunization
+NDF9F85885,Fredericksburg City Public Schools,VA,13,9,PDF text,298,83,0,1.0,signature_attestation
+NDF9F85885,Fredericksburg City Public Schools,VA,13,10,PDF text,238,47,0,1.0,
+NDF9F85885,Fredericksburg City Public Schools,VA,13,11,PDF text,548,187,0,1.0,
+NDF9F85885,Fredericksburg City Public Schools,VA,13,12,PDF text,158,30,0,1.0,
+NDF9F85885,Fredericksburg City Public Schools,VA,13,13,PDF text,307,69,1,0.986,
+RFC1B13C7B,Hanover County Public Schools,VA,7,5,PDF text,468,152,0,1.0,language_hls
+RFC1B13C7B,Hanover County Public Schools,VA,7,6,PDF text,520,198,0,1.0,signature_attestation
+RFC1B13C7B,Hanover County Public Schools,VA,7,7,PDF text,369,93,0,1.0,signature_attestation|health_immunization|medicaid_billing
+N1ABF7E01B,Bellingham Public Schools,WA,19,4,PDF text,167,18,0,1.0,
+N1ABF7E01B,Bellingham Public Schools,WA,19,6,PDF text,202,30,0,1.0,
+F3E8C5D581,Edmonds School District 15,WA,17,3,PDF text,403,139,13,0.914,signature_attestation|housing_mckinney
+F3E8C5D581,Edmonds School District 15,WA,17,4,PDF text,258,65,0,1.0,housing_mckinney
+J34370A2F7,Granger School District 204,WA,23,7,PDF text,346,129,0,1.0,signature_attestation
+J34370A2F7,Granger School District 204,WA,23,8,PDF text,891,322,0,1.0,signature_attestation
+J34370A2F7,Granger School District 204,WA,23,10,PDF text,695,63,11,0.851,
+J34370A2F7,Granger School District 204,WA,23,16,PDF text,157,50,0,1.0,records_ferpa|health_immunization
+JCB5A064F3,Granger School District 204,WA,19,7,PDF text,346,129,0,1.0,signature_attestation
+JCB5A064F3,Granger School District 204,WA,19,8,PDF text,891,322,0,1.0,signature_attestation
+JCB5A064F3,Granger School District 204,WA,19,10,PDF text,695,63,11,0.851,
+JCB5A064F3,Granger School District 204,WA,19,16,PDF text,157,50,0,1.0,records_ferpa|health_immunization
+R358FE4087,Granger School District 204,WA,19,7,PDF text,346,129,0,1.0,signature_attestation
+R358FE4087,Granger School District 204,WA,19,8,PDF text,891,322,0,1.0,signature_attestation
+R358FE4087,Granger School District 204,WA,19,10,PDF text,695,63,11,0.851,
+R358FE4087,Granger School District 204,WA,19,16,PDF text,157,50,0,1.0,records_ferpa|health_immunization
+K970AE5068,Kennewick School District,WA,23,22,PDFKit or Vision OCR,141,37,0,1.0,signature_attestation|health_immunization
+R2978F6A52,Longview School District,WA,13,4,PDF text,486,62,17,0.785,
+R2978F6A52,Longview School District,WA,13,5,PDF text,470,18,1,0.947,
+J3AB807F1E,Marysville School District 25,WA,31,6,PDF text,167,75,0,1.0,signature_attestation|language_hls
+J3AB807F1E,Marysville School District 25,WA,31,8,PDF text,451,142,0,1.0,signature_attestation
+J3AB807F1E,Marysville School District 25,WA,31,15,PDF text,426,148,0,1.0,signature_attestation
+J3AB807F1E,Marysville School District 25,WA,31,16,PDF text,608,228,0,1.0,signature_attestation
+J3AB807F1E,Marysville School District 25,WA,31,28,PDF text,304,98,0,1.0,signature_attestation|health_immunization
+J6EBCADDA5,Marysville School District 25,WA,31,6,PDF text,167,75,0,1.0,signature_attestation|language_hls
+J6EBCADDA5,Marysville School District 25,WA,31,8,PDF text,451,142,0,1.0,signature_attestation
+J6EBCADDA5,Marysville School District 25,WA,31,15,PDF text,426,148,0,1.0,signature_attestation
+J6EBCADDA5,Marysville School District 25,WA,31,16,PDF text,608,228,0,1.0,signature_attestation
+J6EBCADDA5,Marysville School District 25,WA,31,28,PDF text,249,102,0,1.0,signature_attestation|health_immunization
+JB96E10A26,Marysville School District 25,WA,31,6,PDF text,167,75,0,1.0,signature_attestation|language_hls
+JB96E10A26,Marysville School District 25,WA,31,8,PDF text,451,142,0,1.0,signature_attestation
+JB96E10A26,Marysville School District 25,WA,31,13,PDF text,426,148,0,1.0,signature_attestation
+JB96E10A26,Marysville School District 25,WA,31,14,PDF text,608,228,0,1.0,signature_attestation
+JB96E10A26,Marysville School District 25,WA,31,28,PDF text,367,128,0,1.0,signature_attestation|records_ferpa|health_immunization
+R632215D63,Marysville School District 25,WA,32,6,PDF text,374,157,0,1.0,signature_attestation|language_hls
+R632215D63,Marysville School District 25,WA,32,8,PDF text,451,142,0,1.0,signature_attestation
+R632215D63,Marysville School District 25,WA,32,15,PDF text,426,148,0,1.0,signature_attestation
+R632215D63,Marysville School District 25,WA,32,16,PDF text,608,228,0,1.0,signature_attestation
+R632215D63,Marysville School District 25,WA,32,28,PDF text,267,105,0,1.0,signature_attestation|health_immunization
+R7CE8DC899,Mount Baker School District 507,WA,19,10,PDF text,241,14,0,1.0,
+R7CE8DC899,Mount Baker School District 507,WA,19,13,PDF text,232,36,0,1.0,signature_attestation
+R7CE8DC899,Mount Baker School District 507,WA,19,17,PDF text,410,147,0,1.0,signature_attestation
+R7CE8DC899,Mount Baker School District 507,WA,19,18,PDF text,499,196,0,1.0,signature_attestation
+H8423B970A,North Mason School District,WA,17,10,PDF text,429,30,8,0.789,
+R19C3DABE4,North Mason School District 403,WA,17,6,PDF text,89,16,0,1.0,signature_attestation|meal_free_reduced
+R19C3DABE4,North Mason School District 403,WA,17,9,PDF text,429,30,8,0.789,
+N706763440,Orondo School District,WA,24,20,PDF text,124,52,0,1.0,signature_attestation
+RAC4A09803,Quincy School District,WA,16,4,PDF text,376,107,0,1.0,signature_attestation
+RAC4A09803,Quincy School District,WA,16,10,PDF text,376,103,1,0.99,signature_attestation|health_immunization
+RAC4A09803,Quincy School District,WA,16,11,PDF text,790,230,0,1.0,signature_attestation|health_immunization
+F415906ADB,Raymond School District,WA,25,5,PDFKit or Vision OCR,492,157,0,1.0,signature_attestation|housing_mckinney|meal_free_reduced
+F415906ADB,Raymond School District,WA,25,6,PDFKit or Vision OCR,643,176,0,1.0,signature_attestation|meal_free_reduced
+F415906ADB,Raymond School District,WA,25,7,PDF text,355,119,0,1.0,signature_attestation|records_ferpa|media_directory
+F415906ADB,Raymond School District,WA,25,8,PDF text,447,168,0,1.0,signature_attestation|media_directory
+F415906ADB,Raymond School District,WA,25,9,PDF text,495,165,0,1.0,
+F415906ADB,Raymond School District,WA,25,10,PDF text,488,204,0,1.0,medicaid_billing
+F415906ADB,Raymond School District,WA,25,11,PDF text,504,186,0,1.0,media_directory
+F415906ADB,Raymond School District,WA,25,12,PDF text,49,15,0,1.0,
+F415906ADB,Raymond School District,WA,25,13,PDF text,228,93,2,0.979,signature_attestation|media_directory
+F415906ADB,Raymond School District,WA,25,20,PDFKit or Vision OCR,370,162,0,1.0,signature_attestation
+F415906ADB,Raymond School District,WA,25,21,PDFKit or Vision OCR,392,145,0,1.0,
+F415906ADB,Raymond School District,WA,25,22,PDFKit or Vision OCR,272,81,0,1.0,
+F415906ADB,Raymond School District,WA,25,23,PDF text,549,207,0,1.0,
+F415906ADB,Raymond School District,WA,25,24,PDF text,343,127,0,1.0,signature_attestation
+F415906ADB,Raymond School District,WA,25,25,PDFKit or Vision OCR,301,91,0,1.0,signature_attestation
+HD92B67BEA,Toppenish School District,WA,14,6,PDF text,490,21,1,0.955,
+R2DC81EF94,Toppenish School District,WA,14,6,PDF text,490,21,1,0.955,
+HE03127E56,Wapato School District,WA,13,4,PDF text,483,62,16,0.795,
+HE03127E56,Wapato School District,WA,13,5,PDF text,472,18,1,0.947,
+HE03127E56,Wapato School District,WA,13,12,PDFKit or Vision OCR,332,120,0,1.0,signature_attestation
+HE03127E56,Wapato School District,WA,13,13,PDFKit or Vision OCR,499,196,0,1.0,signature_attestation
+HF5C36E37D,Wapato School District,WA,18,3,PDF text,483,62,16,0.795,
+HF5C36E37D,Wapato School District,WA,18,4,PDF text,472,18,1,0.947,
+HF5C36E37D,Wapato School District,WA,18,11,PDFKit or Vision OCR,332,120,0,1.0,signature_attestation
+HF5C36E37D,Wapato School District,WA,18,12,PDFKit or Vision OCR,499,196,0,1.0,signature_attestation
+R45DA44AE2,Wapato School District,WA,16,3,PDF text,483,62,16,0.795,
+R45DA44AE2,Wapato School District,WA,16,4,PDF text,472,18,1,0.947,
+R45DA44AE2,Wapato School District,WA,16,11,PDFKit or Vision OCR,332,120,0,1.0,signature_attestation
+R45DA44AE2,Wapato School District,WA,16,12,PDFKit or Vision OCR,499,196,0,1.0,signature_attestation
+LE6EF1AEA2,Zillah School District,WA,23,23,PDF text,225,95,1,0.99,signature_attestation|records_ferpa
+R62FA05DD1,Brodhead School District,WI,13,13,PDFKit or Vision OCR,141,32,0,1.0,signature_attestation
+H44D089015,Cambridge School District,WI,10,1,PDFKit or Vision OCR,185,75,0,1.0,records_ferpa
+H44D089015,Cambridge School District,WI,10,5,PDFKit or Vision OCR,354,138,0,1.0,signature_attestation|housing_mckinney|health_immunization
+H44D089015,Cambridge School District,WI,10,6,PDFKit or Vision OCR,169,43,0,1.0,
+H44D089015,Cambridge School District,WI,10,7,PDFKit or Vision OCR,68,19,0,1.0,media_directory
+H44D089015,Cambridge School District,WI,10,8,PDFKit or Vision OCR,348,117,0,1.0,
+H44D089015,Cambridge School District,WI,10,9,PDFKit or Vision OCR,395,149,0,1.0,signature_attestation|meal_free_reduced
+H44D089015,Cambridge School District,WI,10,10,PDFKit or Vision OCR,129,41,0,1.0,
+H75DE33EF5,Cambridge School District,WI,17,1,PDFKit or Vision OCR,116,27,0,1.0,
+H75DE33EF5,Cambridge School District,WI,17,2,PDFKit or Vision OCR,134,46,0,1.0,
+H75DE33EF5,Cambridge School District,WI,17,3,PDFKit or Vision OCR,163,37,0,1.0,
+H75DE33EF5,Cambridge School District,WI,17,7,PDFKit or Vision OCR,348,117,0,1.0,
+H75DE33EF5,Cambridge School District,WI,17,8,PDFKit or Vision OCR,357,138,0,1.0,signature_attestation|housing_mckinney|health_immunization
+H75DE33EF5,Cambridge School District,WI,17,9,PDFKit or Vision OCR,169,43,0,1.0,
+H75DE33EF5,Cambridge School District,WI,17,10,PDFKit or Vision OCR,68,19,0,1.0,media_directory
+H75DE33EF5,Cambridge School District,WI,17,11,PDFKit or Vision OCR,706,286,0,1.0,signature_attestation|health_immunization
+H75DE33EF5,Cambridge School District,WI,17,12,PDFKit or Vision OCR,272,85,2,0.977,signature_attestation|health_immunization
+H75DE33EF5,Cambridge School District,WI,17,13,PDFKit or Vision OCR,126,66,0,1.0,signature_attestation|health_immunization
+H75DE33EF5,Cambridge School District,WI,17,14,PDFKit or Vision OCR,270,103,0,1.0,signature_attestation
+H75DE33EF5,Cambridge School District,WI,17,15,PDFKit or Vision OCR,569,210,1,0.995,signature_attestation|health_immunization
+H75DE33EF5,Cambridge School District,WI,17,16,PDFKit or Vision OCR,128,41,0,1.0,
+H75DE33EF5,Cambridge School District,WI,17,17,PDFKit or Vision OCR,395,149,0,1.0,signature_attestation|meal_free_reduced
+HA8D2D7544,Cambridge School District,WI,15,1,PDFKit or Vision OCR,185,75,0,1.0,records_ferpa
+HA8D2D7544,Cambridge School District,WI,15,5,PDFKit or Vision OCR,348,117,0,1.0,
+HA8D2D7544,Cambridge School District,WI,15,6,PDFKit or Vision OCR,358,138,0,1.0,signature_attestation|housing_mckinney|health_immunization
+HA8D2D7544,Cambridge School District,WI,15,7,PDFKit or Vision OCR,169,43,0,1.0,
+HA8D2D7544,Cambridge School District,WI,15,8,PDFKit or Vision OCR,68,19,0,1.0,media_directory
+HA8D2D7544,Cambridge School District,WI,15,9,PDFKit or Vision OCR,702,283,0,1.0,signature_attestation|health_immunization
+HA8D2D7544,Cambridge School District,WI,15,10,PDFKit or Vision OCR,388,124,2,0.984,signature_attestation|health_immunization
+HA8D2D7544,Cambridge School District,WI,15,11,PDFKit or Vision OCR,126,66,0,1.0,signature_attestation|health_immunization
+HA8D2D7544,Cambridge School District,WI,15,12,PDFKit or Vision OCR,270,104,0,1.0,signature_attestation
+HA8D2D7544,Cambridge School District,WI,15,13,PDFKit or Vision OCR,503,186,1,0.995,signature_attestation|health_immunization
+HA8D2D7544,Cambridge School District,WI,15,14,PDFKit or Vision OCR,128,41,0,1.0,
+HA8D2D7544,Cambridge School District,WI,15,15,PDFKit or Vision OCR,395,149,0,1.0,signature_attestation|meal_free_reduced

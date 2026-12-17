@@ -1,0 +1,33 @@
+subset,metric,n_assessed,en_count,en_pct,es_count,es_pct,en_adv_pairs,es_adv_pairs,asymmetry_ratio,mcnemar_p,p_str
+Full sample (N=963 pairs),Accurate PDF /Lang declaration (en vs es),963,378,39.3,51,5.3,336,9,37.33,4.923964655843254e-87,< .0001
+Full sample (N=963 pairs),Structurally tagged PDF (/StructTreeRoot),963,674,70.0,641,66.6,69,36,1.92,0.0016590268898994762,= 0.002
+Full sample (N=963 pairs),Digitally fillable PDF (interactive form fields),963,347,36.0,292,30.3,80,25,3.2,6.880761307711307e-08,< .0001
+Full sample (N=963 pairs),Passes all 4 mechanical ADA/WCAG checks,963,155,16.1,45,4.7,120,10,12.0,4.263429420008222e-25,< .0001
+Full sample (N=963 pairs),Strictly higher 4-point WCAG readiness score,963,393,40.8,80,8.3,393,80,4.91,1.166729510145746e-50,< .0001
+Full sample (N=963 pairs),Free of embedded opposite-language pages,963,927,96.3,700,72.7,248,21,11.81,2.140403395588328e-50,< .0001
+Full sample (N=963 pairs),Newer PDF creation/mod year (edition currency),859,87,10.1,44,5.1,87,44,1.98,0.0002157765247812544,< .001
+Full sample (N=963 pairs),Newer in-text school year (edition currency),438,36,8.2,5,1.1,36,5,7.2,7.8415723692159e-07,< .0001
+1 pair per district (N=683 districts),Accurate PDF /Lang declaration (en vs es),683,276,40.4,43,6.3,241,8,30.12,7.478870706073863e-61,< .0001
+1 pair per district (N=683 districts),Structurally tagged PDF (/StructTreeRoot),683,473,69.3,446,65.3,54,27,2.0,0.0035963477188239636,= 0.004
+1 pair per district (N=683 districts),Digitally fillable PDF (interactive form fields),683,231,33.8,185,27.1,61,15,4.07,9.842847414734858e-08,< .0001
+1 pair per district (N=683 districts),Passes all 4 mechanical ADA/WCAG checks,683,115,16.8,38,5.6,85,8,10.62,2.2644944585065484e-17,< .0001
+1 pair per district (N=683 districts),Strictly higher 4-point WCAG readiness score,683,275,40.3,63,9.2,275,63,4.37,1.0210046856010203e-32,< .0001
+1 pair per district (N=683 districts),Free of embedded opposite-language pages,683,658,96.3,522,76.4,148,12,12.33,5.72673506942769e-31,< .0001
+1 pair per district (N=683 districts),Newer PDF creation/mod year (edition currency),598,69,11.5,36,6.0,69,36,1.92,0.0016590268898994762,= 0.002
+1 pair per district (N=683 districts),Newer in-text school year (edition currency),287,25,8.7,4,1.4,25,4,6.25,0.00010371580719947761,< .001
+Excluding NY (N=791 pairs),Accurate PDF /Lang declaration (en vs es),791,331,41.8,50,6.3,290,9,32.22,9.443662340327173e-74,< .0001
+Excluding NY (N=791 pairs),Structurally tagged PDF (/StructTreeRoot),791,547,69.2,527,66.6,53,33,1.61,0.03985362856053362,= 0.040
+Excluding NY (N=791 pairs),Digitally fillable PDF (interactive form fields),791,284,35.9,235,29.7,68,19,3.58,1.2351631890149983e-07,< .0001
+Excluding NY (N=791 pairs),Passes all 4 mechanical ADA/WCAG checks,791,140,17.7,44,5.6,106,10,10.6,2.163810413257123e-21,< .0001
+Excluding NY (N=791 pairs),Strictly higher 4-point WCAG readiness score,791,333,42.1,67,8.5,333,67,4.97,1.6442272868339265e-43,< .0001
+Excluding NY (N=791 pairs),Free of embedded opposite-language pages,791,765,96.7,618,78.1,159,12,13.25,6.3476630711464385e-34,< .0001
+Excluding NY (N=791 pairs),Newer PDF creation/mod year (edition currency),700,70,10.0,36,5.1,70,36,1.94,0.0012402397143977274,= 0.001
+Excluding NY (N=791 pairs),Newer in-text school year (edition currency),379,23,6.1,5,1.3,23,5,4.6,0.0009122341871261634,< .001
+Excluding NY & CA (N=649 pairs),Accurate PDF /Lang declaration (en vs es),649,271,41.8,48,7.4,232,9,25.78,3.824452520895421e-57,< .0001
+Excluding NY & CA (N=649 pairs),Structurally tagged PDF (/StructTreeRoot),649,443,68.3,424,65.3,47,28,1.68,0.03695490402736874,= 0.037
+Excluding NY & CA (N=649 pairs),Digitally fillable PDF (interactive form fields),649,229,35.3,190,29.3,56,17,3.29,5.268675318129247e-06,< .0001
+Excluding NY & CA (N=649 pairs),Passes all 4 mechanical ADA/WCAG checks,649,110,16.9,44,6.8,76,10,7.6,1.0494057384311549e-13,< .0001
+Excluding NY & CA (N=649 pairs),Strictly higher 4-point WCAG readiness score,649,274,42.2,59,9.1,274,59,4.64,2.9475940677432577e-34,< .0001
+Excluding NY & CA (N=649 pairs),Free of embedded opposite-language pages,649,630,97.1,505,77.8,133,8,16.62,2.413945347243428e-30,< .0001
+Excluding NY & CA (N=649 pairs),Newer PDF creation/mod year (edition currency),564,62,11.0,32,5.7,62,32,1.94,0.0025873089569214023,= 0.003
+Excluding NY & CA (N=649 pairs),Newer in-text school year (edition currency),305,22,7.2,4,1.3,22,4,5.5,0.0005335211753845287,< .001

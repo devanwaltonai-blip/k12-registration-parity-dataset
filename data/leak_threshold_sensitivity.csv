@@ -1,0 +1,5 @@
+min_tokens,min_en_hits,min_en_ratio,spanish_packets_affected,pct_of_963,english_pages_found
+30,6,0.7,271,28.1,812
+30,8,0.78,262,27.2,794
+40,10,0.85,252,26.2,767
+50,12,0.9,245,25.4,747

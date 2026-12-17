@@ -1,0 +1,6 @@
+size_tier,pairs,districts,es_mislabeled_en_pct,es_embedded_en_pct,en_fillable_pct,es_fillable_pct,en_wcag4_pct,es_wcag4_pct
+small (1-5 schools),357,251,26.9,32.5,33.1,26.9,14.8,4.2
+medium (6-15 schools),328,219,28.7,25.0,30.8,25.3,12.2,3.4
+large (16-40 schools),130,96,26.2,25.4,46.2,41.5,18.5,3.8
+very_large (41+ schools),92,65,38.0,15.2,44.6,38.0,32.6,14.1
+unknown,56,52,26.8,30.4,48.2,42.9,14.3,1.8
