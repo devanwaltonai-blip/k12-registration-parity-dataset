@@ -30,9 +30,9 @@ This repository publishes a **deterministic, zero-AI-coder parity audit** of **9
 
 * **58.7% of districts (401 of 683)** had at least one objective Spanish-disadvantaging parity gap.
 * **28.5% of Spanish PDFs (274 of 963)** were actively mislabeled as **English** in their screen-reader language tag—including **59.1%** of Microsoft Word–exported Spanish files.
-* **27.2% of Spanish packets (262 of 963)** embedded at least one English-only page (`796` pages total); among affected packets, **89% (`232`)** left a signature or legal consent page in English and **72% (`189`)** left health/immunization forms in English.
-* **The District-Scale Paradox:** Small districts (1–5 schools) showed the highest rate of embedded English pages (**32.5%** vs. **15.2%** in very large districts), whereas very large districts (41+ schools)—facing the **April 24, 2026 DOJ ADA Title II deadline**—showed the highest rate of mislabeling Spanish files as English (**38.0%** vs. **26.9%** in small districts).
-* **Robustness:** Every headline disparity persists at $p \le .004$ when restricted to one pair per district (`N = 683`) and at $p < .001$ after excluding New York (`N = 791`) or both New York and California (`N = 649`).
+* **27.2% of Spanish packets (262 of 963)** embedded at least one English-only page (`794` pages total); among affected packets, **89% (`232`)** left a signature or legal consent page in English and **72% (`189`)** left health/immunization forms in English.
+* **The District-Scale Paradox:** Small districts (1–5 schools) showed the highest rate of embedded English pages (**32.5%** vs. **15.2%** in very large districts), whereas very large districts (41+ schools)—the group most likely to fall under the earlier ADA Title II web deadline (**April 26, 2027**, for districts serving 50,000 or more people; April 26, 2028 for smaller ones)—showed the highest rate of mislabeling Spanish files as English (**38.0%** vs. **26.9%** in small districts).
+* **Robustness:** Every headline disparity persists at $p \le .004$ when restricted to one pair per district (`N = 683`) and still favors English after excluding New York (`N = 791`) or both New York and California (`N = 649`). In those two subsets every check in the table above holds at $p < .001$ except screen-reader structure ($p = .040$ and $p = .037$). The separate PDF file-date check is $p = .001$ and $p = .003$.
 
 ---
 

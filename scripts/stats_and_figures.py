@@ -357,7 +357,7 @@ def make_svg_fig2(rows):
             svg.append(f'<text x="{x:.1f}" y="{top+ph+22+li*15}" text-anchor="middle" class="ax">{ln}</text>')
         svg.append(f'<text x="{x:.1f}" y="{top+ph+52}" text-anchor="middle" class="foot">(n = {gn})</text>')
 
-    svg.append(f'<text x="28" y="{H-14}" class="foot">Note. Excludes 56 pairs lacking NCES operational school counts. Very large districts face the earliest DOJ ADA Title II WCAG 2.1 AA compliance deadline (April 24, 2026).</text>')
+    svg.append(f'<text x="28" y="{H-14}" class="foot">Note. Excludes 56 pairs lacking NCES operational school counts. Very large districts generally face the earlier DOJ ADA Title II WCAG 2.1 AA compliance deadline (April 26, 2027).</text>')
     svg.append('</svg>')
     with open(os.path.join(FIG_DIR, "Figure 2 - Scale Paradox by District Size.svg"), "w", encoding="utf-8") as f:
         f.write("\n".join(svg))
